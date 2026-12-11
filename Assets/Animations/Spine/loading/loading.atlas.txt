@@ -1,0 +1,10 @@
+loading.png
+size:4096,512
+filter:Linear,Linear
+pma:true
+BG loading
+bounds:1994,103,1200,320
+pattern
+bounds:1204,2,788,421
+string
+bounds:2,332,1200,91

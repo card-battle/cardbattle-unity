@@ -1,0 +1,1612 @@
+fileFormatVersion: 2
+guid: 22bf4b43e7d9249b1900ec66e2253eb6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2138157488461677112
+    second: badge new game_0
+  - first:
+      213: 5922298103302527281
+    second: badge new game_1
+  - first:
+      213: -1418743183787061674
+    second: badge new game_2
+  - first:
+      213: -9182544062360016442
+    second: badge new game_3
+  - first:
+      213: 1667974789126975549
+    second: badge new game_4
+  - first:
+      213: -769884103933864887
+    second: badge new game_5
+  - first:
+      213: -1690254793165412262
+    second: badge new game_6
+  - first:
+      213: -3613057306729034101
+    second: badge new game_7
+  - first:
+      213: -5524336623387135692
+    second: badge new game_8
+  - first:
+      213: 3155760573872412840
+    second: badge new game_9
+  - first:
+      213: 1318752299893285949
+    second: badge new game_10
+  - first:
+      213: -5497435753507844146
+    second: badge new game_11
+  - first:
+      213: 3122470683278435895
+    second: badge new game_12
+  - first:
+      213: 880518178144171576
+    second: badge new game_13
+  - first:
+      213: -5819737101622492964
+    second: badge new game_14
+  - first:
+      213: -2702313797945585533
+    second: badge new game_15
+  - first:
+      213: -2529284351244026218
+    second: badge new game_16
+  - first:
+      213: -3489619175732716114
+    second: badge new game_17
+  - first:
+      213: -7688167556235500992
+    second: badge new game_18
+  - first:
+      213: -8278163735063736406
+    second: badge new game_19
+  - first:
+      213: 6926915206439745756
+    second: badge new game_20
+  - first:
+      213: 1063802073159873133
+    second: badge new game_21
+  - first:
+      213: 1151510759801528418
+    second: badge new game_22
+  - first:
+      213: 8462747874775118364
+    second: badge new game_23
+  - first:
+      213: 1628141129222406874
+    second: badge new game_24
+  - first:
+      213: -188802207304562939
+    second: badge new game_25
+  - first:
+      213: 772020349146409037
+    second: badge new game_26
+  - first:
+      213: 2554875770396703704
+    second: badge new game_27
+  - first:
+      213: 6244152966865565729
+    second: badge new game_28
+  - first:
+      213: -170397760221603302
+    second: badge new game_29
+  - first:
+      213: 6268886489141171718
+    second: badge new game_30
+  - first:
+      213: 2616560009441786417
+    second: badge new game_31
+  - first:
+      213: -2299788922131648063
+    second: badge new game_32
+  - first:
+      213: -2407516554747474719
+    second: badge new game_33
+  - first:
+      213: 7738233241447525067
+    second: badge new game_34
+  - first:
+      213: -3903743284066954986
+    second: badge new game_35
+  - first:
+      213: 2870139652775064668
+    second: badge new game_36
+  - first:
+      213: -2626509802093791597
+    second: badge new game_37
+  - first:
+      213: -4358231959811469949
+    second: badge new game_38
+  - first:
+      213: 5297801553292379423
+    second: badge new game_39
+  - first:
+      213: 328304122436129729
+    second: badge new game_40
+  - first:
+      213: -5085755070387957481
+    second: badge new game_41
+  - first:
+      213: 707311408372069492
+    second: badge new game_42
+  - first:
+      213: 5051899369380322237
+    second: badge new game_43
+  - first:
+      213: -3081912583254122956
+    second: badge new game_44
+  - first:
+      213: -8749017331892114520
+    second: badge new game_45
+  - first:
+      213: -3632003440102332961
+    second: badge new game_46
+  - first:
+      213: -5749291246241877438
+    second: badge new game_47
+  - first:
+      213: 4206675945545865142
+    second: badge new game_48
+  - first:
+      213: -7443943231547044578
+    second: badge new game_49
+  - first:
+      213: -1912676722526250823
+    second: badge new game_50
+  - first:
+      213: 4188583436207030591
+    second: badge new game_51
+  - first:
+      213: -74198340553414092
+    second: badge new game_52
+  - first:
+      213: -3023341264745740160
+    second: badge new game_53
+  - first:
+      213: -3923851844348675945
+    second: badge new game_54
+  - first:
+      213: 2200454100372753679
+    second: badge new game_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: badge new game_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 3760
+        width: 422
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd766ab71db352e0800000000000000
+      internalID: -2138157488461677112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_1
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 3508
+        width: 481
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139115d4fba303250800000000000000
+      internalID: 5922298103302527281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_2
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 3760
+        width: 362
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e8dd6579c9f4ce0800000000000000
+      internalID: -1418743183787061674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_3
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 3508
+        width: 484
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c9a8a493dc019080800000000000000
+      internalID: -9182544062360016442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_4
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 3760
+        width: 271
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d307830cb36d52710800000000000000
+      internalID: 1667974789126975549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_5
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 3508
+        width: 486
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9445dca8c72d055f0800000000000000
+      internalID: -769884103933864887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_6
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 3508
+        width: 489
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58697198320b88e0800000000000000
+      internalID: -1690254793165412262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_7
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 3760
+        width: 262
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e4947b587dbddc0800000000000000
+      internalID: -3613057306729034101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_8
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 3508
+        width: 483
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43134573c1d9553b0800000000000000
+      internalID: -5524336623387135692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_9
+      rect:
+        serializedVersion: 2
+        x: 2511
+        y: 3508
+        width: 478
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a819d1a5838bcb20800000000000000
+      internalID: 3155760573872412840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_10
+      rect:
+        serializedVersion: 2
+        x: 3013
+        y: 3508
+        width: 473
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d346eddca362d4210800000000000000
+      internalID: 1318752299893285949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_11
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 3258
+        width: 250
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf02a01f4f25b3b0800000000000000
+      internalID: -5497435753507844146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_12
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 3256
+        width: 327
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736e16afa8e355b20800000000000000
+      internalID: 3122470683278435895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_13
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 3256
+        width: 337
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836be8a2e9a383c00800000000000000
+      internalID: 880518178144171576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_14
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 3256
+        width: 344
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd041abb0f32c3fa0800000000000000
+      internalID: -5819737101622492964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_15
+      rect:
+        serializedVersion: 2
+        x: 2162
+        y: 3256
+        width: 349
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38011d11be37f7ad0800000000000000
+      internalID: -2702313797945585533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_16
+      rect:
+        serializedVersion: 2
+        x: 2653
+        y: 3256
+        width: 360
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e3524884d26ecd0800000000000000
+      internalID: -2529284351244026218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_17
+      rect:
+        serializedVersion: 2
+        x: 3039
+        y: 3256
+        width: 476
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead5f0539d1629fc0800000000000000
+      internalID: -3489619175732716114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_18
+      rect:
+        serializedVersion: 2
+        x: 3515
+        y: 3508
+        width: 470
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04266ec57542e4590800000000000000
+      internalID: -7688167556235500992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_19
+      rect:
+        serializedVersion: 2
+        x: 3536
+        y: 3256
+        width: 480
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf410b41fd0e1d80800000000000000
+      internalID: -8278163735063736406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_20
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 3415
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8b71d0ea8512060800000000000000
+      internalID: 6926915206439745756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_21
+      rect:
+        serializedVersion: 2
+        x: 2056
+        y: 3386
+        width: 62
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62b40a695263ce00800000000000000
+      internalID: 1063802073159873133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_22
+      rect:
+        serializedVersion: 2
+        x: 2553
+        y: 3358
+        width: 93
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260a2016fecfaff00800000000000000
+      internalID: 1151510759801528418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_23
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 3354
+        width: 56
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12b9a3ca58b17570800000000000000
+      internalID: 8462747874775118364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_24
+      rect:
+        serializedVersion: 2
+        x: 2600
+        y: 3310
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad241831bb1589610800000000000000
+      internalID: 1628141129222406874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_25
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 2714
+        width: 921
+        height: 535
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5074dcc846d316df0800000000000000
+      internalID: -188802207304562939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_26
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 2172
+        width: 921
+        height: 542
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48ae3eca64c6ba00800000000000000
+      internalID: 772020349146409037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_27
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 2714
+        width: 921
+        height: 532
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db7fb31afdb47320800000000000000
+      internalID: 2554875770396703704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_28
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 2172
+        width: 941
+        height: 542
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12839395a00b7a650800000000000000
+      internalID: 6244152966865565729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_29
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 2714
+        width: 921
+        height: 534
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a187fc320a2adf0800000000000000
+      internalID: -170397760221603302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_30
+      rect:
+        serializedVersion: 2
+        x: 2887
+        y: 2714
+        width: 921
+        height: 535
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60651824c0f8ff650800000000000000
+      internalID: 6268886489141171718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_31
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 2614
+        width: 44
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a35482773ef4420800000000000000
+      internalID: 2616560009441786417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_32
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 2172
+        width: 936
+        height: 541
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1f6fdf8228510e0800000000000000
+      internalID: -2299788922131648063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_33
+      rect:
+        serializedVersion: 2
+        x: 2887
+        y: 2172
+        width: 933
+        height: 533
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec8763f278c69ed0800000000000000
+      internalID: -2407516554747474719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_34
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1630
+        width: 921
+        height: 541
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca6999522ab36b60800000000000000
+      internalID: 7738233241447525067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_35
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 1630
+        width: 921
+        height: 536
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6115fd28a2e13d9c0800000000000000
+      internalID: -3903743284066954986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_36
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 1630
+        width: 921
+        height: 529
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c54bb6bbec8c4d720800000000000000
+      internalID: 2870139652775064668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_37
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 1088
+        width: 921
+        height: 542
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3963e173043cc8bd0800000000000000
+      internalID: -2626509802093791597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_38
+      rect:
+        serializedVersion: 2
+        x: 2887
+        y: 1630
+        width: 921
+        height: 537
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38dceaa9f137483c0800000000000000
+      internalID: -4358231959811469949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_39
+      rect:
+        serializedVersion: 2
+        x: 2887
+        y: 1088
+        width: 921
+        height: 542
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15418a9172958940800000000000000
+      internalID: 5297801553292379423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_40
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1088
+        width: 921
+        height: 533
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c31a142cde5e8400800000000000000
+      internalID: 328304122436129729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_41
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 1088
+        width: 921
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71152ee75b4cb69b0800000000000000
+      internalID: -5085755070387957481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_42
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 546
+        width: 932
+        height: 535
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47439997affd0d900800000000000000
+      internalID: 707311408372069492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_43
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 546
+        width: 934
+        height: 539
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb1fe8d5b3fb1640800000000000000
+      internalID: 5051899369380322237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_44
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 546
+        width: 930
+        height: 541
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ed45e85d8da35d0800000000000000
+      internalID: -3081912583254122956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_45
+      rect:
+        serializedVersion: 2
+        x: 2887
+        y: 546
+        width: 924
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aba5d6471f359680800000000000000
+      internalID: -8749017331892114520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_46
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 338
+        width: 371
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd524b94d18889dc0800000000000000
+      internalID: -3632003440102332961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_47
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 4
+        width: 921
+        height: 529
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2427d75921a6630b0800000000000000
+      internalID: -5749291246241877438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_48
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 4
+        width: 921
+        height: 523
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7117b0c7d116a30800000000000000
+      internalID: 4206675945545865142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_49
+      rect:
+        serializedVersion: 2
+        x: 2566
+        y: 4
+        width: 923
+        height: 527
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d0773121dc1b890800000000000000
+      internalID: -7443943231547044578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_50
+      rect:
+        serializedVersion: 2
+        x: 3790
+        y: 275
+        width: 235
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b81aa797aec475e0800000000000000
+      internalID: -1912676722526250823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_51
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 216
+        width: 88
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3184337176d02a30800000000000000
+      internalID: 4188583436207030591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_52
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 104
+        width: 60
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ae36c900568fef0800000000000000
+      internalID: -74198340553414092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_53
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 78
+        width: 80
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088cc08532fea06d0800000000000000
+      internalID: -3023341264745740160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_54
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 4
+        width: 336
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798f55a798dab89c0800000000000000
+      internalID: -3923851844348675945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: badge new game_55
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 4
+        width: 305
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d05458855998e10800000000000000
+      internalID: 2200454100372753679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      badge new game_0: -2138157488461677112
+      badge new game_1: 5922298103302527281
+      badge new game_10: 1318752299893285949
+      badge new game_11: -5497435753507844146
+      badge new game_12: 3122470683278435895
+      badge new game_13: 880518178144171576
+      badge new game_14: -5819737101622492964
+      badge new game_15: -2702313797945585533
+      badge new game_16: -2529284351244026218
+      badge new game_17: -3489619175732716114
+      badge new game_18: -7688167556235500992
+      badge new game_19: -8278163735063736406
+      badge new game_2: -1418743183787061674
+      badge new game_20: 6926915206439745756
+      badge new game_21: 1063802073159873133
+      badge new game_22: 1151510759801528418
+      badge new game_23: 8462747874775118364
+      badge new game_24: 1628141129222406874
+      badge new game_25: -188802207304562939
+      badge new game_26: 772020349146409037
+      badge new game_27: 2554875770396703704
+      badge new game_28: 6244152966865565729
+      badge new game_29: -170397760221603302
+      badge new game_3: -9182544062360016442
+      badge new game_30: 6268886489141171718
+      badge new game_31: 2616560009441786417
+      badge new game_32: -2299788922131648063
+      badge new game_33: -2407516554747474719
+      badge new game_34: 7738233241447525067
+      badge new game_35: -3903743284066954986
+      badge new game_36: 2870139652775064668
+      badge new game_37: -2626509802093791597
+      badge new game_38: -4358231959811469949
+      badge new game_39: 5297801553292379423
+      badge new game_4: 1667974789126975549
+      badge new game_40: 328304122436129729
+      badge new game_41: -5085755070387957481
+      badge new game_42: 707311408372069492
+      badge new game_43: 5051899369380322237
+      badge new game_44: -3081912583254122956
+      badge new game_45: -8749017331892114520
+      badge new game_46: -3632003440102332961
+      badge new game_47: -5749291246241877438
+      badge new game_48: 4206675945545865142
+      badge new game_49: -7443943231547044578
+      badge new game_5: -769884103933864887
+      badge new game_50: -1912676722526250823
+      badge new game_51: 4188583436207030591
+      badge new game_52: -74198340553414092
+      badge new game_53: -3023341264745740160
+      badge new game_54: -3923851844348675945
+      badge new game_55: 2200454100372753679
+      badge new game_6: -1690254793165412262
+      badge new game_7: -3613057306729034101
+      badge new game_8: -5524336623387135692
+      badge new game_9: 3155760573872412840
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

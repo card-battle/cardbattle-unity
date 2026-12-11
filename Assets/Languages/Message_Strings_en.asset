@@ -1,0 +1,392 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Message_Strings_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 0962361746980404d80829ff01a141dc, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 9000000000001
+    m_Localized: We couldn't load your USDC balance. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000002
+    m_Localized: Unable to Load Balance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226187
+    m_Localized: We couldn't cancel this table. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709900
+    m_Localized: Unable to Cancel Table
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226183
+    m_Localized: We couldn't move this card to your Bag. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709896
+    m_Localized: Card Transfer Failed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226184
+    m_Localized: We couldn't complete your claim. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709897
+    m_Localized: Claim Failed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000003
+    m_Localized: We couldn't load your claimable matches. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000004
+    m_Localized: Unable to Load Claims
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226186
+    m_Localized: We couldn't create this table. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709899
+    m_Localized: Unable to Create Table
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226190
+    m_Localized: Something went wrong. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709903
+    m_Localized: Something Went Wrong
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000005
+    m_Localized: We couldn't load your match history. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000006
+    m_Localized: Unable to Load History
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787906293308001
+    m_Localized: We couldn't load the fairness data. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787906293308002
+    m_Localized: Unable to Load Fairness Data
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000007
+    m_Localized: We couldn't export this image. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000008
+    m_Localized: Unable to Export Image
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000009
+    m_Localized: We couldn't save this image. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000010
+    m_Localized: Unable to Save Image
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787905841425000
+    m_Localized: User does not have enough SOL balance.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910778295001
+    m_Localized: Failed to start up. Please check your connection and try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910778295002
+    m_Localized: Startup Error
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226185
+    m_Localized: We couldn't join this table. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709898
+    m_Localized: Unable to Join Table
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8534388367361
+    m_Localized: We couldn't load app settings. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665837568
+    m_Localized: You cancelled the wallet connection request.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709888
+    m_Localized: Wallet Connection Cancelled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226176
+    m_Localized: We couldn't connect your wallet. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709889
+    m_Localized: Unable to Connect Wallet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8534388367363
+    m_Localized: We couldn't load Home. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8534388367360
+    m_Localized: We couldn't load your profile. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8534371590144
+    m_Localized: We couldn't reconnect your wallet. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8534384173056
+    m_Localized: Your session has expired. Please sign in again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226177
+    m_Localized: You cancelled the message signing request.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709890
+    m_Localized: Message Signing Cancelled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226178
+    m_Localized: We couldn't verify your wallet. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709891
+    m_Localized: Unable to Verify Wallet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8534388367362
+    m_Localized: We couldn't load your wallet assets. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226191
+    m_Localized: Check your internet connection and try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709904
+    m_Localized: Network Connection Lost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226181
+    m_Localized: We couldn't deposit your cards. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709894
+    m_Localized: Deposit Failed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226182
+    m_Localized: We couldn't withdraw your cards. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709895
+    m_Localized: Withdraw Failed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226179
+    m_Localized: We couldn't update your avatar. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709892
+    m_Localized: Unable to Update Avatar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000011
+    m_Localized: We couldn't load this profile. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000012
+    m_Localized: Unable to Load Profile
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226180
+    m_Localized: We couldn't update your display name. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709893
+    m_Localized: Unable to Update Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226188
+    m_Localized: Another player has already joined this table.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709901
+    m_Localized: "Table Can\u2019t Be Cancelled"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226189
+    m_Localized: The transaction couldn't be completed. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709902
+    m_Localized: Transaction Failed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5441006672535552
+    m_Localized: Please check your internet connection and restart the game.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5441006693507072
+    m_Localized: Download failed. Retrying... ({0}/{1})
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5454779865096192
+    m_Localized: Couldn't load content. Check your connection and try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7563159480033280
+    m_Localized: Your wallet didn't respond to the connection request. Please try
+      again, or choose a different wallet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7563159492616192
+    m_Localized: Wallet Not Responding
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7563159492616193
+    m_Localized: This wallet can't complete the connection. Please choose a different
+      wallet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7563159492616194
+    m_Localized: Wallet Not Supported
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10106855173906432
+    m_Localized: Saved to your gallery.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10106855194877952
+    m_Localized: Saved
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10127702475399168
+    m_Localized: We couldn't start Quick Play. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10127702483787776
+    m_Localized: Unable to Start Quick Play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057961205760
+    m_Localized: This card is locked by another player.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982976
+    m_Localized: Selection limit reached.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982977
+    m_Localized: This card is no longer available.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982978
+    m_Localized: This card's value can't be used right now.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982979
+    m_Localized: Card pricing is temporarily unavailable. Please try again shortly.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982980
+    m_Localized: This request expired. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982981
+    m_Localized: You already have a Quick Play game in progress.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982982
+    m_Localized: This game is no longer available.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982983
+    m_Localized: This table no longer exists.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982984
+    m_Localized: This table can't be joined right now.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982985
+    m_Localized: "Your seat reservation expired \u2014 please try joining again."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982986
+    m_Localized: Your staked value is outside this table's allowed range.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982987
+    m_Localized: This wallet doesn't match your account. Please reconnect your wallet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982988
+    m_Localized: The game is still syncing with the blockchain. Please try again
+      shortly.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10130713595600896
+    m_Localized: You already have a deposit in progress. Resume signing it, or cancel
+      it?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10130713624961024
+    m_Localized: You already have a withdrawal in progress. Resume signing it, or
+      cancel it?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10130713624961025
+    m_Localized: Operation In Progress
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10130713624961026
+    m_Localized: We couldn't refresh your cards. Please try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10130713624961027
+    m_Localized: Unable to Refresh Cards
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10131949992534016
+    m_Localized: Another wallet extension answered the signature request, so the
+      message was signed by a different account. Disable or lock the other wallet
+      (Backpack is the usual one) and try again, or switch to that wallet instead.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10131950017699840
+    m_Localized: '{0} did not respond to the connection request. Please try again,
+      or choose a different wallet.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10131950017699841
+    m_Localized: '{0} can''t sign in from an app on Android yet. Please choose another
+      wallet.'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

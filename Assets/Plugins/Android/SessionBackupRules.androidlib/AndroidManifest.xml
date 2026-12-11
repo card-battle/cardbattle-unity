@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Carries res/xml/data_extraction_rules.xml only. A resource cannot live directly under
+     Assets/Plugins/Android since Unity 2020, so it needs a library module of its own. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          package="fun.thecollector.backuprules"
+          android:versionCode="1"
+          android:versionName="1.0">
+</manifest>

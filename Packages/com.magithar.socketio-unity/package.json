@@ -1,0 +1,26 @@
+{
+    "name": "com.magithar.socketio-unity",
+    "version": "1.7.1",
+    "displayName": "Socket.IO Unity Client",
+    "description": "Real-time multiplayer infrastructure for Unity — lobby systems, player sync, and live backend over Socket.IO v4. WebGL-ready.",
+    "unity": "2020.1",
+    "dependencies": {
+        "com.unity.nuget.newtonsoft-json": "3.2.2"
+    },
+    "keywords": [
+        "socketio",
+        "websocket",
+        "networking",
+        "realtime",
+        "multiplayer",
+        "lobby",
+        "webgl",
+        "matchmaking",
+        "player-sync"
+    ],
+    "author": {
+        "name": "Magithar",
+        "url": "https://github.com/Magithar"
+    },
+    "license": "MIT"
+}

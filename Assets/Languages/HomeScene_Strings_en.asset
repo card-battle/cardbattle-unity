@@ -1,0 +1,201 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: HomeScene_Strings_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 113558647ef8c4acba38c80bd505c7f5, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 8500000000025
+    m_Localized: "About The Collector\n\u258E\n\u258E The Collector is a card battler
+      built for collectors, by collectors. We believe the cards sitting in your portfolio
+      shouldn't just gather dust \u2014 they should compete.\n\u258E\n\u258E Every
+      match run on The Collector is powered by verifiable on-chain fairness, so outcomes
+      can never be rigged behind the scenes. Bring your graded cards to the table,
+      stake what you're willing to risk, and battle head-to-head or against the house
+      for a shot at claiming your opponent's cards.\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000001
+    m_Localized: Avatar updated!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000002
+    m_Localized: 'Your balance: {0} USDC'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000004
+    m_Localized: 'Cards selected: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000026
+    m_Localized: Type a message...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000027
+    m_Localized: Chat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000005
+    m_Localized: This card exceeds the remaining fee.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000006
+    m_Localized: Claim submitted
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000028
+    m_Localized: Cover Fee
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000010
+    m_Localized: 'Fee: ${0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000013
+    m_Localized: 'Total value: ${0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000029
+    m_Localized: Insufficient USDC or fee card value.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000047
+    m_Localized: Leaderboard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000048
+    m_Localized: Live wins
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000016
+    m_Localized: Loading claims...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000017
+    m_Localized: Loading history...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000018
+    m_Localized: Loading USDC balance...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000030
+    m_Localized: About us
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000031
+    m_Localized: Fairness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000032
+    m_Localized: History
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000033
+    m_Localized: Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000034
+    m_Localized: Log out
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000035
+    m_Localized: Sound
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000036
+    m_Localized: Wiki
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000019
+    m_Localized: Update display name success.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000037
+    m_Localized: New table appear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000038
+    m_Localized: 'Offset:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000020
+    m_Localized: Preparing claim...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000039
+    m_Localized: Display name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000040
+    m_Localized: Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000041
+    m_Localized: Plays
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000042
+    m_Localized: Points
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000043
+    m_Localized: Player Profile
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000044
+    m_Localized: Referral
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000045
+    m_Localized: Vol
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000046
+    m_Localized: Wallet address
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000021
+    m_Localized: 'Table value: ${0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000022
+    m_Localized: 'Total FMV: ${0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000024
+    m_Localized: "You: #{0} \u2014 {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2437257423216640
+    m_Localized: 'Fee:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3249703603920896
+    m_Localized: '{0} has joined your table'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10111885339779072
+    m_Localized: My Collector Profile
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10111885339779073
+    m_Localized: Someone
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

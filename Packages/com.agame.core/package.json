@@ -1,0 +1,11 @@
+{
+  "name": "com.agame.core",
+  "version": "0.3.18",
+  "displayName": "AGame Core",
+  "description": "Core utilities shared across Unity projects: MessageSystem, SoundSetting, Singletons, extension helpers, and Input/Save/Scene/Time managers.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity.ugui": "2.0.0",
+    "com.unity.inputsystem": "1.19.0"
+  }
+}

@@ -1,0 +1,244 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: LobbyScene_Strings Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: LobbyScene_Strings
+  m_TableCollectionNameGuidString: f44913d1f8b8b481e815a26e404a0c64
+  m_Entries:
+  - m_Id: 1787907320425000
+    m_Key: LOADING_JOINING_TABLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425001
+    m_Key: LOADING_CREATING_TABLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425002
+    m_Key: LOADING_LEAVING_TABLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425003
+    m_Key: LOADING_EOS_COMMIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425004
+    m_Key: LOADING_CONFIRMING_SEAT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425005
+    m_Key: LOADING_CREATING_GAME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425006
+    m_Key: LOADING_CONFIRMING_GAME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425007
+    m_Key: GENERIC_ERROR_RETRY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425008
+    m_Key: STAKED_VALUE_TOO_LOW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425009
+    m_Key: STAKED_VALUE_TOO_HIGH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425010
+    m_Key: TABLE_STAKE_MISMATCH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425011
+    m_Key: SEAT_RESERVATION_EXPIRED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425012
+    m_Key: NO_LONGER_SEATED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425013
+    m_Key: CARD_LOCKED_BY_OTHER_PLAYER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425014
+    m_Key: SELECTION_LIMIT_REACHED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425015
+    m_Key: QUICK_PLAY_START_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425016
+    m_Key: INVITE_LINK_COPIED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425017
+    m_Key: ON_TABLE_COUNT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425018
+    m_Key: REQS_RANGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425019
+    m_Key: NEED_AMOUNT_TO_JOIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425020
+    m_Key: JOIN_VALUE_RANGE_HINT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425021
+    m_Key: CREATE_TABLE_TX_BUILD_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425022
+    m_Key: CREATE_TABLE_TX_SEND_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425023
+    m_Key: CREATE_TABLE_TX_ERROR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425024
+    m_Key: JOIN_TABLE_TX_BUILD_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425025
+    m_Key: JOIN_TABLE_TX_SEND_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425026
+    m_Key: JOIN_TABLE_TX_ERROR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425027
+    m_Key: QUICK_PLAY_TX_BUILD_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425028
+    m_Key: QUICK_PLAY_TX_SEND_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425029
+    m_Key: QUICK_PLAY_TX_ERROR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425030
+    m_Key: TABLE_STATE_PREPARING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425031
+    m_Key: TABLE_STATE_LIVE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425032
+    m_Key: TABLE_STATE_END
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425033
+    m_Key: OPEN_TABLES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425034
+    m_Key: TABLES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425035
+    m_Key: MY_TABLES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425036
+    m_Key: CREATE_TABLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425037
+    m_Key: MORE_INFORMATION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425038
+    m_Key: KEEP_TABLE_AFTER_WINS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425039
+    m_Key: RATE_LABEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425040
+    m_Key: ENTRY_VALUE_EXPLAINER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425041
+    m_Key: AMOUNT_STAKED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425042
+    m_Key: OPEN_SEAT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425043
+    m_Key: INVITE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425044
+    m_Key: PACK_NUMBER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425045
+    m_Key: GO_TO_COLLECTOR_CRYPT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425046
+    m_Key: QUICK_PICK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425047
+    m_Key: NO_CARD_AVAILABLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425048
+    m_Key: ADD_CARD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425049
+    m_Key: LOADING_SELECTING_CARD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425050
+    m_Key: LOADING_DESELECTING_CARD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5350151584473088
+    m_Key: LOADING_CANCEL_TABLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10119130064609280
+    m_Key: QUICK_PLAY_CONFIRM_TIMEOUT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10132731689164800
+    m_Key: QUICK_PLAY_VOIDED
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1404809237475623209
+  references:
+    version: 2
+    RefIds:
+    - rid: 1404809237475623209
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1787823105302

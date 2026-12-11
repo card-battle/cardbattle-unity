@@ -1,0 +1,884 @@
+fileFormatVersion: 2
+guid: 7f81ed272e9a149a590eb26f31f7bde4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1993050390034824194
+    second: arena_0
+  - first:
+      213: -1724905335169894904
+    second: arena_1
+  - first:
+      213: 1643933334098706608
+    second: arena_2
+  - first:
+      213: -7212883418893098035
+    second: arena_3
+  - first:
+      213: -7904787958097755365
+    second: arena_4
+  - first:
+      213: 786996631453649948
+    second: arena_5
+  - first:
+      213: -1626570274924437340
+    second: arena_6
+  - first:
+      213: 7188186737488087570
+    second: arena_7
+  - first:
+      213: 2984209912331748658
+    second: arena_8
+  - first:
+      213: -2643601552750644432
+    second: arena_9
+  - first:
+      213: 3967288250101761808
+    second: arena_10
+  - first:
+      213: 3788878959401524427
+    second: arena_11
+  - first:
+      213: 8620912739594495848
+    second: arena_12
+  - first:
+      213: -2321715114269313515
+    second: arena_13
+  - first:
+      213: 4904866558659138982
+    second: arena_14
+  - first:
+      213: 6095531703798809978
+    second: arena_15
+  - first:
+      213: -7631453236013897583
+    second: arena_16
+  - first:
+      213: -5910678197868586838
+    second: arena_17
+  - first:
+      213: 6895749157048677184
+    second: arena_18
+  - first:
+      213: -1661469147291477478
+    second: arena_19
+  - first:
+      213: 6928372018879328217
+    second: arena_20
+  - first:
+      213: -7898152063602147187
+    second: arena_21
+  - first:
+      213: -8291163066649927056
+    second: arena_22
+  - first:
+      213: 221272080128910214
+    second: arena_23
+  - first:
+      213: -3323981294705695158
+    second: arena_24
+  - first:
+      213: -4745521140642684600
+    second: arena_25
+  - first:
+      213: 8233016776440436987
+    second: arena_26
+  - first:
+      213: 5899589105225639010
+    second: arena_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: arena_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 4
+        width: 591
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3458ada334754e0800000000000000
+      internalID: -1993050390034824194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_1
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 8
+        width: 675
+        height: 379
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806b5029cb7ef08e0800000000000000
+      internalID: -1724905335169894904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_2
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 4
+        width: 345
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0806d48ac60d610800000000000000
+      internalID: 1643933334098706608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_3
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 4
+        width: 310
+        height: 361
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3629afeb0b6eb90800000000000000
+      internalID: -7212883418893098035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_4
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 4
+        width: 284
+        height: 383
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b134cc4cb3d8c4290800000000000000
+      internalID: -7904787958097755365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_5
+      rect:
+        serializedVersion: 2
+        x: 2205
+        y: 4
+        width: 314
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c49314449fbea00800000000000000
+      internalID: 786996631453649948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_6
+      rect:
+        serializedVersion: 2
+        x: 2519
+        y: 187
+        width: 75
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a06be0f3f24d69e0800000000000000
+      internalID: -1626570274924437340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_7
+      rect:
+        serializedVersion: 2
+        x: 2619
+        y: 109
+        width: 57
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ac62bc0c191c360800000000000000
+      internalID: 7188186737488087570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_8
+      rect:
+        serializedVersion: 2
+        x: 2573
+        y: 141
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235cbbfaa1b0a6920800000000000000
+      internalID: 2984209912331748658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_9
+      rect:
+        serializedVersion: 2
+        x: 3082
+        y: 4
+        width: 76
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03370a8e46a005bd0800000000000000
+      internalID: -2643601552750644432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_10
+      rect:
+        serializedVersion: 2
+        x: 3325
+        y: 4
+        width: 51
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01785e4d4a3ae0730800000000000000
+      internalID: 3967288250101761808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_11
+      rect:
+        serializedVersion: 2
+        x: 3455
+        y: 4
+        width: 51
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc5418d65dc49430800000000000000
+      internalID: 3788878959401524427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_12
+      rect:
+        serializedVersion: 2
+        x: 2603
+        y: 82
+        width: 37
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8676b2b0672a3a770800000000000000
+      internalID: 8620912739594495848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_13
+      rect:
+        serializedVersion: 2
+        x: 2640
+        y: 4
+        width: 115
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5167250976c97cfd0800000000000000
+      internalID: -2321715114269313515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_14
+      rect:
+        serializedVersion: 2
+        x: 2755
+        y: 4
+        width: 107
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a51293e526911440800000000000000
+      internalID: 4904866558659138982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_15
+      rect:
+        serializedVersion: 2
+        x: 2862
+        y: 4
+        width: 115
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a754f020acda79450800000000000000
+      internalID: 6095531703798809978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_16
+      rect:
+        serializedVersion: 2
+        x: 2978
+        y: 4
+        width: 104
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 198e26b07b1a71690800000000000000
+      internalID: -7631453236013897583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_17
+      rect:
+        serializedVersion: 2
+        x: 3158
+        y: 4
+        width: 80
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa89562ce7d09fda0800000000000000
+      internalID: -5910678197868586838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_18
+      rect:
+        serializedVersion: 2
+        x: 3238
+        y: 4
+        width: 87
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043f516b25f92bf50800000000000000
+      internalID: 6895749157048677184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_19
+      rect:
+        serializedVersion: 2
+        x: 3376
+        y: 4
+        width: 79
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a9b660d9641f8e0800000000000000
+      internalID: -1661469147291477478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_20
+      rect:
+        serializedVersion: 2
+        x: 3506
+        y: 4
+        width: 77
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dfee01a4a5862060800000000000000
+      internalID: 6928372018879328217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_21
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 4
+        width: 75
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80c9fa5b80246290800000000000000
+      internalID: -7898152063602147187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_22
+      rect:
+        serializedVersion: 2
+        x: 3659
+        y: 4
+        width: 67
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0722e7d8e1fdfec80800000000000000
+      internalID: -8291163066649927056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_23
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 4
+        width: 49
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683abc6d8cd121300800000000000000
+      internalID: 221272080128910214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_24
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 4
+        width: 38
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a462609af98ded1d0800000000000000
+      internalID: -3323981294705695158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_25
+      rect:
+        serializedVersion: 2
+        x: 3726
+        y: 4
+        width: 70
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841e2e95aa5842eb0800000000000000
+      internalID: -4745521140642684600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_26
+      rect:
+        serializedVersion: 2
+        x: 3796
+        y: 4
+        width: 64
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf85095432d814270800000000000000
+      internalID: 8233016776440436987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena_27
+      rect:
+        serializedVersion: 2
+        x: 3860
+        y: 4
+        width: 60
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2642db9a80d8fd150800000000000000
+      internalID: 5899589105225639010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      arena_0: -1993050390034824194
+      arena_1: -1724905335169894904
+      arena_10: 3967288250101761808
+      arena_11: 3788878959401524427
+      arena_12: 8620912739594495848
+      arena_13: -2321715114269313515
+      arena_14: 4904866558659138982
+      arena_15: 6095531703798809978
+      arena_16: -7631453236013897583
+      arena_17: -5910678197868586838
+      arena_18: 6895749157048677184
+      arena_19: -1661469147291477478
+      arena_2: 1643933334098706608
+      arena_20: 6928372018879328217
+      arena_21: -7898152063602147187
+      arena_22: -8291163066649927056
+      arena_23: 221272080128910214
+      arena_24: -3323981294705695158
+      arena_25: -4745521140642684600
+      arena_26: 8233016776440436987
+      arena_27: 5899589105225639010
+      arena_3: -7212883418893098035
+      arena_4: -7904787958097755365
+      arena_5: 786996631453649948
+      arena_6: -1626570274924437340
+      arena_7: 7188186737488087570
+      arena_8: 2984209912331748658
+      arena_9: -2643601552750644432
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

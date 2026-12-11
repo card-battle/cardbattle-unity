@@ -1,0 +1,18 @@
+{
+    "name": "MagitharSocketIO",
+    "rootNamespace": "MagitharSocketIO",
+    "references": [
+        "Unity.Newtonsoft.Json",
+        "Unity.Profiling.Core",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

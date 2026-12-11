@@ -1,0 +1,11 @@
+{
+    "id": "b977ff0a25524247a86551cdf998c5e6",
+    "platform": "WebGL",
+    "stagedAtUtc": "2026-09-24 10:57:22Z",
+    "stagedAtUtcTicks": 639258442429849260,
+    "unityVersion": "6000.3.17f1",
+    "bundleVersion": "0.1.1",
+    "gitCommit": "60d1ac2e04a240be3249bbbb75b4166acdc88d36",
+    "catalogHash": "e4d63d203eeb1be16c90e5df5f77e822",
+    "remoteContentUrl": "https://thecollector-dev.s3.ap-southeast-1.amazonaws.com/addressable/WebGL"
+}

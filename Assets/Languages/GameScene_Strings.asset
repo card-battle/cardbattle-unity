@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5be51871efa6c3e4eae1703925c8f5ac, type: 3}
+  m_Name: GameScene_Strings
+  m_EditorClassIdentifier: Unity.Localization.Editor::UnityEditor.Localization.StringTableCollection
+  m_SharedTableData: {fileID: 11400000, guid: 8bad71fb5ff604359a0da269692556a2, type: 2}
+  m_Tables:
+  - {fileID: 11400000, guid: d27d697a69b2749c99dc04375162d8be, type: 2}
+  - {fileID: 11400000, guid: d5727d999a5dc4442ac01b92f3f46336, type: 2}
+  - {fileID: 11400000, guid: 2b83f2bd4e3f9449faad985be6d243d1, type: 2}
+  - {fileID: 11400000, guid: 3975c063d04c843a6b3222251d89d89c, type: 2}
+  m_Extensions: []
+  m_Group: String Table
+  references:
+    version: 2
+    RefIds: []

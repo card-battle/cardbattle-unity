@@ -1,0 +1,283 @@
+mascot.png
+size:4096,2880
+filter:Linear,Linear
+FX/Energy_00
+bounds:602,356,282,282
+FX/Energy_01
+bounds:602,356,282,282
+FX/Energy_02
+bounds:3127,365,282,282
+FX/Energy_03
+bounds:2137,367,282,282
+FX/Energy_04
+bounds:2,402,282,282
+FX/Energy_05
+bounds:2463,495,282,282
+FX/Energy_06
+bounds:318,503,282,282
+FX/Energy_07
+bounds:997,513,282,282
+FX/Energy_08
+bounds:1853,576,282,282
+FX/Energy_09
+bounds:3603,581,282,282
+FX/Energy_10
+bounds:1285,611,282,282
+FX/Energy_11
+bounds:2843,639,282,282
+FX/Energy_12
+bounds:713,640,282,282
+FX/Energy_13
+bounds:3319,649,282,282
+FX/Energy_14
+bounds:2179,651,282,282
+FX/colum light/colume light_00
+bounds:1823,42,162,318
+offsets:167,44,500,1000
+rotate:90
+FX/colum light/colume light_01
+bounds:3338,162,182,346
+offsets:158,39,500,1000
+rotate:90
+FX/colum light/colume light_02
+bounds:886,312,199,371
+offsets:150,37,500,1000
+rotate:90
+FX/colum light/colume light_03
+bounds:2915,923,219,402
+offsets:140,34,500,1000
+rotate:90
+FX/colum light/colume light_04
+bounds:1704,1118,262,477
+offsets:119,22,500,1000
+rotate:90
+FX/colum light/colume light_05
+bounds:511,1082,258,498
+offsets:121,26,500,1000
+rotate:90
+FX/colum light/colume light_06
+bounds:2,1255,255,507
+offsets:122,27,500,1000
+rotate:90
+FX/colum light/colume light_07
+bounds:1189,1129,252,513
+offsets:124,26,500,1000
+rotate:90
+FX/colum light/colume light_08
+bounds:2193,1215,246,532
+offsets:127,23,500,1000
+rotate:90
+FX/colum light/colume light_09
+bounds:1631,1382,244,560
+offsets:128,23,500,1000
+rotate:90
+FX/colum light/colume light_10
+bounds:3759,2302,239,576
+offsets:131,23,500,1000
+FX/colum light/colume light_11
+bounds:3267,1516,233,601
+offsets:135,22,500,1000
+rotate:90
+FX/colum light/colume light_12
+bounds:1631,1628,224,627
+offsets:140,21,500,1000
+rotate:90
+FX/colum light/colume light_13
+bounds:2260,1463,216,642
+offsets:144,23,500,1000
+rotate:90
+FX/colum light/colume light_14
+bounds:3870,1648,204,652
+offsets:150,24,500,1000
+FX/colum light/colume light_15
+bounds:516,1342,198,671
+offsets:151,26,500,1000
+rotate:90
+FX/colum light/colume light_16
+bounds:2904,1326,188,700
+offsets:153,30,500,1000
+rotate:90
+FX/colum light/colume light_17
+bounds:2727,1144,180,717
+offsets:158,34,500,1000
+rotate:90
+FX/colum light/colume light_18
+bounds:1018,2133,172,745
+offsets:164,37,500,1000
+FX/colum light/colume light_19
+bounds:713,2107,163,771
+offsets:168,45,500,1000
+FX/colum light/colume light_20
+bounds:878,2129,138,749
+offsets:180,64,500,1000
+FX/colum light/colume light_21
+bounds:580,2107,131,771
+offsets:184,64,500,1000
+FX/colum light/colume light_22
+bounds:459,2095,119,783
+offsets:190,68,500,1000
+FX/colum light/colume light_23
+bounds:341,2070,116,808
+offsets:192,80,500,1000
+FX/colum light/colume light_24
+bounds:135,2046,83,832
+offsets:200,94,500,1000
+FX/colum light/colume light_25
+bounds:2,2026,67,852
+offsets:200,94,500,1000
+FX/colum light/colume light_26
+bounds:281,2050,58,828
+offsets:201,124,500,1000
+FX/colum light/colume light_27
+bounds:220,2049,59,829
+offsets:199,129,500,1000
+FX/colum light/colume light_28
+bounds:71,2046,62,832
+offsets:195,138,500,1000
+FX/colum light/colume light_29
+bounds:2246,2726,63,152
+offsets:194,142,500,1000
+FX/colum light/colume light_30
+bounds:3627,2728,62,150
+offsets:194,147,500,1000
+FX/colum light/colume light_31
+bounds:3691,2730,62,148
+offsets:192,152,500,1000
+FX/light
+bounds:2,1512,512,512
+FX/shockwave_58
+bounds:1220,1854,1024,1024
+FX/wild_swirl_00003
+bounds:3686,84,268,220
+offsets:73,92,400,400
+FX/wild_swirl_00004
+bounds:2,163,278,237
+offsets:67,102,400,400
+FX/wild_swirl_00005
+bounds:2260,1696,278,244
+offsets:64,107,400,400
+FX/wild_swirl_00006
+bounds:2747,362,282,275
+offsets:56,77,400,400
+FX/wild_swirl_00007
+bounds:430,787,281,293
+offsets:56,59,400,400
+FX/wild_swirl_00008
+bounds:1569,654,282,282
+offsets:56,58,400,400
+FX/wild_swirl_00009
+bounds:3745,306,276,273
+offsets:63,58,400,400
+FX/wild_swirl_00010
+bounds:1569,363,270,289
+offsets:68,41,400,400
+FX/wild_swirl_00011
+bounds:2,686,256,314
+offsets:76,32,400,400
+rotate:90
+FX/wild_swirl_00012
+bounds:3848,865,246,329
+offsets:80,34,400,400
+FX/wild_swirl_00013
+bounds:3411,346,233,332
+offsets:91,36,400,400
+rotate:90
+FX/wild_swirl_00014
+bounds:1853,860,256,324
+offsets:78,42,400,400
+rotate:90
+FX/wild_swirl_00015
+bounds:1281,335,280,274
+offsets:63,90,400,400
+FX/wild_swirl_00016
+bounds:286,250,285,251
+offsets:57,102,400,400
+FX/wild_swirl_00017
+bounds:2206,67,281,189
+offsets:51,106,400,400
+FX/wild_swirl_00018
+bounds:3887,612,251,196
+offsets:57,98,400,400
+rotate:90
+FX/wild_swirl_00019
+bounds:2311,2765,77,113
+offsets:70,89,400,400
+FX/wild_swirl_00020
+bounds:4000,2792,58,86
+offsets:89,93,400,400
+FX/wild_swirl_00021
+bounds:4000,2792,58,86
+offsets:89,93,400,400
+HEAD
+bounds:2246,1917,961,885
+rotate:90
+armL
+bounds:2469,779,363,444
+rotate:90
+armR
+bounds:1841,206,308,363
+rotate:270
+body
+bounds:534,1542,565,684
+rotate:90
+diamonds ring
+bounds:3129,1750,1128,628
+rotate:90
+earB
+bounds:3271,2,158,336
+rotate:90
+earF
+bounds:3078,2542,159,336
+eye R close
+bounds:1189,1395,230,102
+eye open
+bounds:573,122,232,294
+rotate:90
+eyebrown L
+bounds:2938,2809,123,69
+eyebrown R
+bounds:3174,2814,126,64
+footF
+bounds:1519,123,316,238
+footL
+bounds:2992,128,344,235
+forearmL
+bounds:1121,35,298,299
+rotate:90
+forearmR
+bounds:2662,50,302,310
+hand
+bounds:969,797,346,352
+hand L open
+bounds:1220,1499,409,353
+handL
+bounds:869,53,224,257
+handR
+bounds:282,11,237,242
+rotate:90
+legF
+bounds:2,943,310,426
+rotate:90
+legL
+bounds:2183,935,278,432
+rotate:90
+mouth
+bounds:713,936,195,144
+mouth close
+bounds:1192,2670,208,26
+rotate:90
+neck
+bounds:2421,258,235,295
+rotate:90
+neck scraf
+bounds:1306,930,545,197
+scrafB
+bounds:2540,1602,753,435
+shoulderF
+bounds:3127,664,137,257
+thingF
+bounds:3370,933,325,445
+rotate:90
+thingL
+bounds:3606,1192,322,486
+rotate:90

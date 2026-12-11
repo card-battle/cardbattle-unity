@@ -1,0 +1,200 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: HomeScene_Strings Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: HomeScene_Strings
+  m_TableCollectionNameGuidString: 113558647ef8c4acba38c80bd505c7f5
+  m_Entries:
+  - m_Id: 8500000000025
+    m_Key: ABOUT_US_BODY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000001
+    m_Key: AVATAR_UPDATE_SUCCESS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000002
+    m_Key: BALANCE_DISPLAY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000004
+    m_Key: CARDS_SELECTED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000026
+    m_Key: CHAT_INPUT_PLACEHOLDER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000027
+    m_Key: CHAT_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000005
+    m_Key: CLAIM_EXCEEDS_FEE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000006
+    m_Key: CLAIM_SUBMITTED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000028
+    m_Key: COVER_FEE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000010
+    m_Key: FEE_LABEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000013
+    m_Key: HISTORY_TOTAL_VALUE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000029
+    m_Key: INSUFFICIENT_CLAIM_FUNDS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000047
+    m_Key: LEADERBOARD_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000048
+    m_Key: LIVE_WINS_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000016
+    m_Key: LOADING_CLAIMS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000017
+    m_Key: LOADING_HISTORY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000018
+    m_Key: LOADING_USDC_BALANCE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000030
+    m_Key: MENU_ABOUT_US
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000031
+    m_Key: MENU_FAIRNESS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000032
+    m_Key: MENU_HISTORY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000033
+    m_Key: MENU_LANGUAGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000034
+    m_Key: MENU_LOG_OUT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000035
+    m_Key: MENU_SOUND
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000036
+    m_Key: MENU_WIKI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000019
+    m_Key: NAME_UPDATE_SUCCESS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000037
+    m_Key: NEW_TABLE_NOTIFICATION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000038
+    m_Key: OFFSET_LABEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000020
+    m_Key: PREPARING_CLAIM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000039
+    m_Key: PROFILE_DISPLAY_NAME_LABEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000040
+    m_Key: PROFILE_NAME_FIELD_LABEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000041
+    m_Key: PROFILE_PLAYS_LABEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000042
+    m_Key: PROFILE_POINTS_LABEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000043
+    m_Key: PROFILE_POPUP_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000044
+    m_Key: PROFILE_REFERRAL_LABEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000045
+    m_Key: PROFILE_VOL_LABEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000046
+    m_Key: PROFILE_WALLET_ADDRESS_LABEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000021
+    m_Key: TABLE_VALUE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000022
+    m_Key: TOTAL_FMV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8500000000024
+    m_Key: YOUR_RANK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2437257423216640
+    m_Key: FEE_LABEL_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3249703603920896
+    m_Key: PLAYER_JOINED_TABLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10111885339779072
+    m_Key: PROFILE_SHARE_SUBJECT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10111885339779073
+    m_Key: SOMEONE
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1404809237475623208
+  references:
+    version: 2
+    RefIds:
+    - rid: 1404809237475623208
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1787823105095

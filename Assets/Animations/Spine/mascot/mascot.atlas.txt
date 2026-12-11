@@ -1,0 +1,229 @@
+mascot.png
+size:4088,4088
+filter:Linear,Linear
+scale:0.5
+FX/circle/slash radius02
+bounds:1556,2978,257,257
+FX/circle/slash radius03
+bounds:1297,2978,257,257
+FX/circle/slash radius04
+bounds:1038,2978,257,257
+FX/circle/slash radius05
+bounds:779,3053,257,257
+FX/circle/slash radius06
+bounds:520,3053,257,257
+FX/circle/slash radius07
+bounds:261,3124,257,257
+FX/circle/slash radius08
+bounds:3612,3172,257,257
+FX/circle/slash radius09
+bounds:3353,3172,257,257
+FX/circle/slash radius10
+bounds:3094,3172,257,257
+FX/circle/slash radius11
+bounds:2835,3172,257,257
+FX/circle/slash radius12
+bounds:2576,3172,257,257
+FX/circle/slash radius13
+bounds:2317,3172,257,257
+FX/circle/slash radius14
+bounds:2,3231,257,257
+FX/circle/slash radius15
+bounds:2058,3237,257,257
+FX/circle/slash radius16
+bounds:1799,3237,257,257
+FX/circle/slash radius17
+bounds:1540,3237,257,257
+FX/circle/slash radius18
+bounds:1281,3237,257,257
+FX/circle/slash radius19
+bounds:1022,3312,257,257
+FX/circle/slash radius20
+bounds:763,3312,257,257
+FX/circle/slash radius21
+bounds:504,3383,257,257
+FX/circle/slash radius22
+bounds:504,3383,257,257
+FX/crytal/crytal03
+bounds:2963,2849,126,126
+FX/crytal/crytal04
+bounds:1581,2850,126,126
+FX/crytal/crytal05
+bounds:1453,2850,126,126
+FX/crytal/crytal06
+bounds:1325,2850,126,126
+FX/crytal/crytal07
+bounds:1197,2850,126,126
+FX/crytal/crytal08
+bounds:3160,2851,126,126
+FX/crytal/crytal09
+bounds:3571,2853,126,126
+FX/crytal/crytal10
+bounds:3957,2876,126,126
+FX/crytal/crytal11
+bounds:2,2891,126,126
+FX/crytal/crytal12
+bounds:3742,3044,126,126
+FX/crytal/crytal13
+bounds:3885,3455,126,126
+FX/explo/explo_02
+bounds:2457,4032,51,51
+offsets:103,104,257,257
+FX/explo/explo_03
+bounds:2582,3591,199,198
+offsets:29,32,257,257
+FX/explo/explo_04
+bounds:3871,3004,208,210
+offsets:24,24,257,257
+FX/explo/explo_05
+bounds:3871,3216,213,211
+offsets:23,24,257,257
+rotate:90
+FX/explo/explo_06
+bounds:2,3019,208,210
+offsets:24,24,257,257
+FX/explo/explo_07
+bounds:2379,3587,201,202
+offsets:28,27,257,257
+FX/explo/explo_08
+bounds:3356,2982,193,188
+offsets:35,33,257,257
+FX/explo/explo_09
+bounds:3160,2979,194,191
+offsets:32,33,257,257
+FX/explo/explo_10
+bounds:2764,2975,197,195
+offsets:30,31,257,257
+FX/explo/explo_11
+bounds:2366,2973,197,197
+offsets:30,30,257,257
+FX/explo/explo_12
+bounds:2565,2975,197,195
+offsets:30,31,257,257
+FX/explo/explo_13
+bounds:2963,2977,195,193
+offsets:31,32,257,257
+FX/explo/explo_14
+bounds:3551,2981,189,189
+offsets:34,34,257,257
+FX/explo/explo_15
+bounds:212,2939,183,183
+offsets:37,37,257,257
+FX/explo/explo_16
+bounds:397,2880,171,172
+offsets:44,44,257,257
+rotate:90
+FX/light
+bounds:1815,2979,256,256
+FX/shockwave_54
+bounds:861,3571,512,512
+FX/slide/slide_00
+bounds:3383,3431,500,150
+FX/slide/slide_01
+bounds:2881,3431,500,150
+FX/slide/slide_02
+bounds:2379,3431,500,150
+FX/slide/slide_03
+bounds:2,3490,500,150
+FX/slide/slide_04
+bounds:1877,3496,500,150
+FX/slide/slide_05
+bounds:1375,3496,500,150
+FX/slide/slide_06
+bounds:3851,3583,500,150
+rotate:90
+FX/slide/slide_07
+bounds:3699,3583,500,150
+rotate:90
+FX/slide/slide_08
+bounds:1811,3648,500,150
+FX/slide/slide_09
+bounds:3547,3583,500,150
+rotate:90
+FX/slide/slide_10
+bounds:3395,3583,500,150
+rotate:90
+FX/slide/slide_11
+bounds:3243,3583,500,150
+rotate:90
+FX/slide/slide_12
+bounds:3091,3583,500,150
+rotate:90
+FX/slide/slide_13
+bounds:2939,3583,500,150
+rotate:90
+FX/slide/slide_14
+bounds:2787,3583,500,150
+rotate:90
+_armB
+bounds:261,3386,123,102
+_armF
+bounds:2789,2861,127,112
+_body
+bounds:571,2878,173,195
+rotate:90
+_handB
+bounds:4003,3909,89,66
+rotate:90
+_handF
+bounds:2052,2862,125,133
+_head
+bounds:2073,2970,291,248
+rotate:180
+_leg 2
+bounds:2093,3823,107,190
+_scarf
+bounds:520,3327,146,54
+offsets:0,0,147,54
+_scarfB
+bounds:2561,2850,226,123
+black Rectangle
+bounds:1375,3649,434,434
+crytal
+bounds:2175,3873,116,137
+crytal 2
+bounds:1952,3943,31,38
+crytal glow
+bounds:2514,3791,271,292
+eyeL-lash
+bounds:4003,3848,68,67
+eyeL1
+bounds:1935,4067,22,16
+eyeL2
+bounds:2378,4061,22,22
+eyeL3
+bounds:2293,3920,51,70
+eyeL4
+bounds:4003,4000,64,83
+eyeR
+bounds:1872,4055,62,28
+eyebrowL
+bounds:2402,4060,30,23
+eyebrowR
+bounds:2344,4067,31,16
+legF1
+bounds:2205,2875,117,163
+rotate:90
+legF2
+bounds:1985,3911,106,88
+mascot/card_01
+bounds:982,2847,129,213
+rotate:90
+mascot/card_02
+bounds:1815,2848,129,213
+rotate:90
+mascot/card_03
+bounds:3356,2850,129,213
+rotate:90
+mascot/card_04
+bounds:3742,2873,129,213
+rotate:90
+mascot/card_05
+bounds:767,2922,129,213
+rotate:90
+mouth
+bounds:1811,4036,59,47
+ring
+bounds:1811,3800,702,283
+ring glow
+bounds:2,3642,857,441

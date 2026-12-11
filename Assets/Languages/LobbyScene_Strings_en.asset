@@ -1,0 +1,242 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: LobbyScene_Strings_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: f44913d1f8b8b481e815a26e404a0c64, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1787907320425000
+    m_Localized: Joining table...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425001
+    m_Localized: Creating table...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425002
+    m_Localized: Leaving table...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425003
+    m_Localized: Waiting for EOS commit confirmation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425004
+    m_Localized: Confirming your seat...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425005
+    m_Localized: Creating game...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425006
+    m_Localized: Confirming your game...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425007
+    m_Localized: "Something went wrong \u2014 please try again."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425008
+    m_Localized: Staked value too low.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425009
+    m_Localized: Staked value too high.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425010
+    m_Localized: "This table's stake no longer matches on-chain \u2014 please try
+      again."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425011
+    m_Localized: "Your seat reservation expired \u2014 please try joining again."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425012
+    m_Localized: You're no longer seated at this table.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425013
+    m_Localized: This card is locked by another player.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425014
+    m_Localized: Selection limit reached.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425015
+    m_Localized: Unable to start Quick Play.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425016
+    m_Localized: Invite link copied to clipboard!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425017
+    m_Localized: On table ({0}/{1})
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425018
+    m_Localized: 'Reqs: ${0} - ${1}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425019
+    m_Localized: Need ${0} - ${1} to join
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425020
+    m_Localized: Joining table will require value between ${0} - ${1}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425021
+    m_Localized: Create table failed while preparing the transaction.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425022
+    m_Localized: Create table failed while sending the transaction.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425023
+    m_Localized: 'Create table failed: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425024
+    m_Localized: Join table failed while preparing the transaction.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425025
+    m_Localized: Join table failed while sending the transaction.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425026
+    m_Localized: 'Join table failed: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425027
+    m_Localized: Quick Play failed while preparing the transaction.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425028
+    m_Localized: Quick Play failed while sending the transaction.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425029
+    m_Localized: 'Quick Play failed: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425030
+    m_Localized: Preparing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425031
+    m_Localized: Live
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425032
+    m_Localized: End
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425033
+    m_Localized: Open Tables
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425034
+    m_Localized: Tables
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425035
+    m_Localized: My Tables
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425036
+    m_Localized: Create Table
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425037
+    m_Localized: More Information
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425038
+    m_Localized: Keep table after wins
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425039
+    m_Localized: 'Rate:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425040
+    m_Localized: "Min Entry Value = Stake value x Rate Value\nMax Entry Value = Stake
+      Value \xF7 Rate Value"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425041
+    m_Localized: '{0} Staked'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425042
+    m_Localized: Open seat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425043
+    m_Localized: Invite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425044
+    m_Localized: Pack {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425045
+    m_Localized: Go to Collector Crypt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425046
+    m_Localized: Quick pick
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425047
+    m_Localized: No Card Available
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425048
+    m_Localized: Add Card
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425049
+    m_Localized: Selecting card...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907320425050
+    m_Localized: Deselecting card...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5350151584473088
+    m_Localized: Canceling table...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10119130064609280
+    m_Localized: Your game is taking longer than expected to confirm. Please check
+      again shortly.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10132731689164800
+    m_Localized: "This match was voided \u2014 your cards have been returned."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

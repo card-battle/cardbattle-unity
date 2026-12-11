@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: GameScene_Strings_zh
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: zh
+  m_SharedData: {fileID: 11400000, guid: 8bad71fb5ff604359a0da269692556a2, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1787908949692000
+    m_Localized: "\u6CE2\u6B21 {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787908949692001
+    m_Localized: "\u83B7\u80DC\u540E\u4FDD\u7559\u724C\u684C: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787908949692002
+    m_Localized: "\u786E\u5B9A\u8981\u79BB\u5F00\u5BF9\u5C40\u5417?\n\u5373\u4F7F\u60A8\u79BB\u5F00,
+      \u5BF9\u5C40\u4ECD\u4F1A\u7EE7\u7EED."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787908949692003
+    m_Localized: "\u8981\u79BB\u5F00\u5BF9\u5C40\u5417?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787908949692004
+    m_Localized: "\u79BB\u5F00"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787908949692005
+    m_Localized: "\u7EE7\u7EED"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787908949692006
+    m_Localized: "\u6B63\u5728\u7B49\u5F85\u5BF9\u5C40\u5F00\u59CB..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787909312270005
+    m_Localized: "\u5173\u95ED\u724C\u684C"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787909312270006
+    m_Localized: "\u8FD4\u56DE\u5927\u5385"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787909312270007
+    m_Localized: "\u5BFB\u627E\u5BF9\u624B"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2827425783209984
+    m_Localized: "\u8FD4\u56DE\u4E3B\u9875"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10132731450089472
+    m_Localized: "\u672C\u5C40\u5BF9\u6218\u5DF2\u4F5C\u5E9F. \u60A8\u7684\u5361\u724C\u5DF2\u9000\u8FD8."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

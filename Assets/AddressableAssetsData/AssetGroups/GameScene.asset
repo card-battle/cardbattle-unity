@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: GameScene
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: GameScene
+  m_GUID: ba2b47833c30849cfb4f49aef4f20040
+  m_SerializeEntries:
+  - m_GUID: 288c8fd13c040497c9de3d3f4fd947cd
+    m_Address: Assets/Animations/Spine/popup winlose
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Game
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 468151afb094b4f4f831b3779615a898
+    m_Address: Assets/Animations/Spine/mascot in game
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a8bb24724491b4daf80f4f170fe170e1
+    m_Address: GameScene
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Game
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bc55775baade241a6b546e1ad646497a
+    m_Address: Assets/Animations/Spine/mascot_attack
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bdb2f6c84c1f34712b8e6df7e2e2fb51
+    m_Address: Assets/Images/Atlas_Game.spriteatlasv2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Game
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e89fab3c5a2c1463ea5a2d86e2fdfd99
+    m_Address: Assets/Animations/Spine/win lose header
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Game
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 33dbec2690cef4024b5d3fc6fbc6a0d9, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: d3c97fdc66a8642f0ab1086302ebabda, type: 2}
+    - {fileID: 11400000, guid: 7e1bddd3e0bc547b396902ee85cfb6b9, type: 2}

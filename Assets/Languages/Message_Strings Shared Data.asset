@@ -1,0 +1,388 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Message_Strings Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Message_Strings
+  m_TableCollectionNameGuidString: 0962361746980404d80829ff01a141dc
+  m_Entries:
+  - m_Id: 9000000000001
+    m_Key: BALANCE_LOAD_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000002
+    m_Key: BALANCE_LOAD_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226187
+    m_Key: CANCEL_TABLE_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709900
+    m_Key: CANCEL_TABLE_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226183
+    m_Key: CARD_TRANSFER_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709896
+    m_Key: CARD_TRANSFER_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226184
+    m_Key: CLAIM_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709897
+    m_Key: CLAIM_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000003
+    m_Key: CLAIMS_LOAD_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000004
+    m_Key: CLAIMS_LOAD_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226186
+    m_Key: CREATE_TABLE_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709899
+    m_Key: CREATE_TABLE_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226190
+    m_Key: GENERIC_SERVER_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709903
+    m_Key: GENERIC_SERVER_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000005
+    m_Key: HISTORY_LOAD_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000006
+    m_Key: HISTORY_LOAD_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787906293308001
+    m_Key: FAIRNESS_LOAD_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787906293308002
+    m_Key: FAIRNESS_LOAD_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000007
+    m_Key: IMAGE_EXPORT_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000008
+    m_Key: IMAGE_EXPORT_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000009
+    m_Key: IMAGE_SAVE_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000010
+    m_Key: IMAGE_SAVE_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787905841425000
+    m_Key: INSUFFICIENT_SOL_BALANCE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910778295001
+    m_Key: STARTUP_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910778295002
+    m_Key: STARTUP_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226185
+    m_Key: JOIN_TABLE_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709898
+    m_Key: JOIN_TABLE_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8534388367361
+    m_Key: LOGIN_CONFIG_FETCH_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665837568
+    m_Key: LOGIN_CONNECT_CANCELLED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709888
+    m_Key: LOGIN_CONNECT_CANCELLED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226176
+    m_Key: LOGIN_CONNECT_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709889
+    m_Key: LOGIN_CONNECT_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8534388367363
+    m_Key: LOGIN_HOME_LOAD_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8534388367360
+    m_Key: LOGIN_PROFILE_FETCH_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8534371590144
+    m_Key: LOGIN_RECONNECT_WALLET_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8534384173056
+    m_Key: LOGIN_SESSION_EXPIRED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226177
+    m_Key: LOGIN_SIGN_CANCELLED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709890
+    m_Key: LOGIN_SIGN_CANCELLED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226178
+    m_Key: LOGIN_VERIFY_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709891
+    m_Key: LOGIN_VERIFY_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8534388367362
+    m_Key: LOGIN_WALLET_ASSETS_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226191
+    m_Key: NETWORK_LOST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709904
+    m_Key: NETWORK_LOST_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226181
+    m_Key: POCKET_DEPOSIT_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709894
+    m_Key: POCKET_DEPOSIT_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226182
+    m_Key: POCKET_WITHDRAW_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709895
+    m_Key: POCKET_WITHDRAW_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226179
+    m_Key: PROFILE_AVATAR_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709892
+    m_Key: PROFILE_AVATAR_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000011
+    m_Key: PROFILE_LOAD_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9000000000012
+    m_Key: PROFILE_LOAD_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226180
+    m_Key: PROFILE_NAME_UPDATE_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709893
+    m_Key: PROFILE_NAME_UPDATE_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226188
+    m_Key: TABLE_ALREADY_JOINED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709901
+    m_Key: TABLE_ALREADY_JOINED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 674226189
+    m_Key: TRANSACTION_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223116709902
+    m_Key: TRANSACTION_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5441006672535552
+    m_Key: CONTENT_LOAD_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5441006693507072
+    m_Key: CONTENT_LOAD_RETRYING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5454779865096192
+    m_Key: SCENE_LOAD_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7563159480033280
+    m_Key: LOGIN_WALLET_UNRESPONSIVE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7563159492616192
+    m_Key: LOGIN_WALLET_UNRESPONSIVE_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7563159492616193
+    m_Key: LOGIN_WALLET_UNSUPPORTED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7563159492616194
+    m_Key: LOGIN_WALLET_UNSUPPORTED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10106855173906432
+    m_Key: IMAGE_SAVED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10106855194877952
+    m_Key: IMAGE_SAVED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10127702475399168
+    m_Key: QUICK_PLAY_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10127702483787776
+    m_Key: QUICK_PLAY_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057961205760
+    m_Key: ERR_CARD_LOCKED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982976
+    m_Key: ERR_CARD_LIMIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982977
+    m_Key: ERR_CARD_UNAVAILABLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982978
+    m_Key: ERR_CARD_VALUE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982979
+    m_Key: ERR_PRICING_UNAVAILABLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982980
+    m_Key: ERR_REQUEST_EXPIRED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982981
+    m_Key: ERR_ACTIVE_QUICK_PLAY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982982
+    m_Key: ERR_GAME_NOT_FOUND
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982983
+    m_Key: ERR_TABLE_NOT_FOUND
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982984
+    m_Key: ERR_TABLE_UNAVAILABLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982985
+    m_Key: ERR_SEAT_REQUIRED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982986
+    m_Key: ERR_STAKE_OUT_OF_RANGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982987
+    m_Key: ERR_ACCOUNT_MISMATCH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129057977982988
+    m_Key: ERR_ONCHAIN_SYNC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10130713595600896
+    m_Key: OPERATION_IN_PROGRESS_DEPOSIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10130713624961024
+    m_Key: OPERATION_IN_PROGRESS_WITHDRAW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10130713624961025
+    m_Key: OPERATION_IN_PROGRESS_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10130713624961026
+    m_Key: CARDS_REFRESH_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10130713624961027
+    m_Key: CARDS_REFRESH_FAILED_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10131949992534016
+    m_Key: LOGIN_WRONG_SIGNER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10131950017699840
+    m_Key: LOGIN_WALLET_UNRESPONSIVE_NAMED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10131950017699841
+    m_Key: LOGIN_WALLET_UNSUPPORTED_NAMED
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1404809237475623215
+  references:
+    version: 2
+    RefIds:
+    - rid: 1404809237475623215
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1787824304375

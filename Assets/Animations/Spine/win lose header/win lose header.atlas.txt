@@ -1,0 +1,135 @@
+win lose header.png
+size:4061,4061
+filter:Linear,Linear
+scale:0.5
+BG
+bounds:1115,3605,1156,454
+circle 1
+bounds:906,3288,427,315
+circle 2
+bounds:3271,3279,372,287
+circle 3
+bounds:304,2812,320,261
+rotate:90
+circle FX 1
+bounds:1335,3299,419,304
+circle FX 1 lose
+bounds:1756,3300,418,303
+circle FX 2 star
+bounds:2273,3402,657,662
+rotate:90
+circle FX 3
+bounds:367,3436,537,536
+fx/fx_burst_00
+bounds:2360,2798,300,300
+fx/fx_burst_01
+bounds:2058,2798,300,300
+fx/fx_burst_02
+bounds:2,2832,300,300
+fx/fx_burst_03
+bounds:3710,2957,300,300
+fx/fx_burst_04
+bounds:3408,2957,300,300
+fx/fx_burst_05
+bounds:2780,2957,300,300
+fx/fx_burst_06
+bounds:3106,2977,300,300
+fx/fx_burst_07
+bounds:908,2986,300,300
+fx/fx_burst_08
+bounds:606,2986,300,300
+fx/fx_burst_09
+bounds:1335,2997,300,300
+fx/fx_burst_10
+bounds:1756,2998,300,300
+fx/fx_burst_11
+bounds:2478,3100,300,300
+fx/fx_burst_12
+bounds:2176,3100,300,300
+fx/fx_burst_13
+bounds:304,3134,300,300
+fx/fx_burst_14
+bounds:2,3358,300,300
+fx/fx_burst_15
+bounds:2,3660,300,300
+fx/wild_swirl_00003
+bounds:1497,2885,135,110
+offsets:36,46,200,200
+fx/wild_swirl_00004
+bounds:3367,2836,139,119
+offsets:34,51,200,200
+fx/wild_swirl_00005
+bounds:3226,2852,139,123
+offsets:32,53,200,200
+fx/wild_swirl_00006
+bounds:2780,3262,141,138
+offsets:28,38,200,200
+fx/wild_swirl_00007
+bounds:906,3610,140,147
+offsets:28,29,200,200
+fx/wild_swirl_00008
+bounds:606,3293,141,141
+offsets:28,29,200,200
+fx/wild_swirl_00009
+bounds:1021,2847,138,137
+offsets:31,29,200,200
+fx/wild_swirl_00010
+bounds:749,3289,135,145
+offsets:34,20,200,200
+fx/wild_swirl_00011
+bounds:2,3199,128,157
+offsets:38,16,200,200
+fx/wild_swirl_00012
+bounds:3146,3293,123,164
+offsets:40,17,200,200
+fx/wild_swirl_00013
+bounds:132,3190,117,166
+offsets:45,18,200,200
+fx/wild_swirl_00014
+bounds:906,3759,128,162
+offsets:39,21,200,200
+fx/wild_swirl_00015
+bounds:878,2847,141,137
+offsets:31,45,200,200
+fx/wild_swirl_00016
+bounds:3082,2850,142,125
+offsets:29,51,200,200
+fx/wild_swirl_00017
+bounds:3508,2861,141,94
+offsets:25,53,200,200
+fx/wild_swirl_00018
+bounds:3651,2857,126,98
+offsets:28,49,200,200
+fx/wild_swirl_00019
+bounds:4020,4002,39,57
+offsets:35,44,200,200
+fx/wild_swirl_00020
+bounds:268,4029,30,43
+offsets:44,47,200,200
+rotate:90
+fx/wild_swirl_00021
+bounds:268,4029,30,43
+offsets:44,47,200,200
+rotate:90
+header shape1
+bounds:2,3892,1111,167
+header shape2
+bounds:2662,2820,396,204
+rotate:180
+header shape3
+bounds:1209,2816,420,306
+rotate:180
+lose text
+bounds:1637,2849,361,147
+partern
+bounds:2937,3684,1081,375
+star left
+bounds:73,4039,105,20
+star particle
+bounds:313,4039,19,20
+star right
+bounds:180,4037,86,22
+top masking
+bounds:2937,3258,1111,424
+win  text
+bounds:567,2840,309,144

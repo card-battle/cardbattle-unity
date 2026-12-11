@@ -1,0 +1,91 @@
+win lose popup.png
+size:1497,1464
+filter:Linear,Linear
+scale:0.5
+armL
+bounds:882,1088,29,28
+armR
+bounds:913,1085,29,28
+body
+bounds:643,1085,57,42
+circle back
+bounds:968,568,253,253
+circle back lose
+bounds:1139,823,253,253
+eybrowL
+bounds:573,1411,13,9
+eybrowR
+bounds:1361,4,13,8
+eye lose
+bounds:1046,907,73,74
+eyeL
+bounds:617,1085,25,31
+eyeR
+bounds:1377,5,24,12
+eyebrow_lose
+bounds:808,1093,33,24
+forearmL
+bounds:843,1087,38,27
+forearmL lose
+bounds:950,875,94,106
+forearmR
+bounds:573,1435,38,27
+handL
+bounds:699,1085,41,44
+handL lose
+bounds:950,983,95,94
+handR
+bounds:950,830,41,44
+head
+bounds:1361,15,109,86
+lose-popup bot
+bounds:573,1028,564,414
+offsets:0,0,564,456
+lose-popup top
+bounds:1223,568,272,227
+lose-popupBG
+bounds:2,2,569,729
+mouth
+bounds:573,1422,20,11
+mouth lose
+bounds:1326,3,33,9
+partern
+bounds:573,2,1081,375
+rotate:90
+ring
+bounds:1361,103,109,60
+scaft
+bounds:742,1090,65,38
+tear
+bounds:1346,14,29,15
+text A
+bounds:1429,165,44,59
+text D
+bounds:1429,226,43,56
+text E
+bounds:1361,403,33,57
+text R
+bounds:1429,344,38,57
+text R2
+bounds:1389,344,38,57
+text W
+bounds:1361,165,66,57
+text_L
+bounds:1396,403,30,57
+text_O
+bounds:1047,987,46,58
+text_S
+bounds:1429,284,39,58
+text_T
+bounds:1384,226,43,57
+white star
+bounds:1033,823,80,80
+win-popup bot
+bounds:950,2,564,410
+offsets:0,0,564,452
+rotate:90
+win-popup top
+bounds:1139,1078,272,227
+rotate:90
+win-popupBG
+bounds:2,733,569,729

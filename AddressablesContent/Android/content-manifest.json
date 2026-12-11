@@ -1,0 +1,11 @@
+{
+    "id": "277d28f5a7a54257873a17fcbb5ee5a6",
+    "platform": "Android",
+    "stagedAtUtc": "2026-09-24 08:59:01Z",
+    "stagedAtUtcTicks": 639258371416712310,
+    "unityVersion": "6000.3.17f1",
+    "bundleVersion": "0.1.1",
+    "gitCommit": "88dd3a8ae2f6fd66a76639e6f0bca74ae2790f96",
+    "catalogHash": "eda2d3175572bee5b0d253fc26e9c976",
+    "remoteContentUrl": "https://thecollector-dev.s3.ap-southeast-1.amazonaws.com/addressable/Android"
+}

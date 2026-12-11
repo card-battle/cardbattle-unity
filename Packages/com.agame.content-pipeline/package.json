@@ -1,0 +1,7 @@
+{
+  "name": "com.agame.content-pipeline",
+  "version": "0.3.18",
+  "displayName": "AGame Content Pipeline",
+  "description": "Unified asset-loading facade (IAssetProvider) with Resources and Addressables implementations, a Package Importer editor tool, UniTask-based Firebase/Addressables manager wrappers, and a HybridCLR deploy window. Per-project ContentPipelineConfig and S3 upload tooling arrive in later versions.",
+  "unity": "2022.3"
+}

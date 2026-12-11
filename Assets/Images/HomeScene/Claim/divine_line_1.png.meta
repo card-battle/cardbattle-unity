@@ -1,0 +1,1105 @@
+fileFormatVersion: 2
+guid: 9e96a75a2b1044acda25fdf2133ef2d7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4998053106673080456
+    second: divine_line_1_0
+  - first:
+      213: 1691275955380053344
+    second: divine_line_1_1
+  - first:
+      213: 6498404882213584094
+    second: divine_line_1_2
+  - first:
+      213: -3229792331134029402
+    second: divine_line_1_3
+  - first:
+      213: -9213413523901176176
+    second: divine_line_1_4
+  - first:
+      213: 3074775198481647397
+    second: divine_line_1_5
+  - first:
+      213: -5925959275233423722
+    second: divine_line_1_6
+  - first:
+      213: 4191440808001161885
+    second: divine_line_1_7
+  - first:
+      213: 391068090649855284
+    second: divine_line_1_8
+  - first:
+      213: 7877060137797659296
+    second: divine_line_1_9
+  - first:
+      213: 1972361059304673188
+    second: divine_line_1_10
+  - first:
+      213: 4936356126351624306
+    second: divine_line_1_11
+  - first:
+      213: 2395672203677645810
+    second: divine_line_1_12
+  - first:
+      213: 2176837264491768646
+    second: divine_line_1_13
+  - first:
+      213: -1338502327325468026
+    second: divine_line_1_14
+  - first:
+      213: 8198171583874944336
+    second: divine_line_1_15
+  - first:
+      213: -1463236011029920529
+    second: divine_line_1_16
+  - first:
+      213: 1073073808187587983
+    second: divine_line_1_17
+  - first:
+      213: -1229212828953290446
+    second: divine_line_1_18
+  - first:
+      213: 3100807377325650757
+    second: divine_line_1_19
+  - first:
+      213: 8730271625592350719
+    second: divine_line_1_20
+  - first:
+      213: 2406027892428195262
+    second: divine_line_1_21
+  - first:
+      213: -1089830160913429908
+    second: divine_line_1_22
+  - first:
+      213: 669378697925149848
+    second: divine_line_1_23
+  - first:
+      213: -411352565627764589
+    second: divine_line_1_24
+  - first:
+      213: 2786550750318085702
+    second: divine_line_1_25
+  - first:
+      213: 1824526046614458270
+    second: divine_line_1_26
+  - first:
+      213: -6121734627993249166
+    second: divine_line_1_27
+  - first:
+      213: -133588550311217644
+    second: divine_line_1_28
+  - first:
+      213: 890724278854620342
+    second: divine_line_1_29
+  - first:
+      213: -8841248706541396372
+    second: divine_line_1_30
+  - first:
+      213: -1896138385093766448
+    second: divine_line_1_31
+  - first:
+      213: 185111376437872744
+    second: divine_line_1_32
+  - first:
+      213: -3045624615140906395
+    second: divine_line_1_33
+  - first:
+      213: 1946514179778988534
+    second: divine_line_1_34
+  - first:
+      213: -3235928798367468999
+    second: divine_line_1_35
+  - first:
+      213: 7174297460824905536
+    second: divine_line_1_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: divine_line_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 21
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88859c7d1d6ac5540800000000000000
+      internalID: 4998053106673080456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_1
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0656699458e987710800000000000000
+      internalID: 1691275955380053344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_2
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc31037fc8fe2a50800000000000000
+      internalID: 6498404882213584094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_3
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1b97cacf87d23d0800000000000000
+      internalID: -3229792331134029402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_4
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096271bf631632080800000000000000
+      internalID: -9213413523901176176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_5
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5270ead80cbcbaa20800000000000000
+      internalID: 3074775198481647397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_6
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ec74eaf63c2cda0800000000000000
+      internalID: -5925959275233423722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_7
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a4cf9253dfa2a30800000000000000
+      internalID: 4191440808001161885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_8
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435cc224b5a5d6500800000000000000
+      internalID: 391068090649855284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_9
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aaa1dbf570f05d60800000000000000
+      internalID: 7877060137797659296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_10
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af0ba4feeb3f5b10800000000000000
+      internalID: 1972361059304673188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_11
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27803043eb5718440800000000000000
+      internalID: 4936356126351624306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_12
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fbbb7a2d232f3120800000000000000
+      internalID: 2395672203677645810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_13
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b6ddb65fda53e10800000000000000
+      internalID: 2176837264491768646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_14
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a5bb8993fac6de0800000000000000
+      internalID: -1338502327325468026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_15
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d4198ae91c5c170800000000000000
+      internalID: 8198171583874944336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_16
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4800cb99a81bbe0800000000000000
+      internalID: -1463236011029920529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_17
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8dfbc271f254ee00800000000000000
+      internalID: 1073073808187587983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_18
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239d2e8d175f0fee0800000000000000
+      internalID: -1229212828953290446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_19
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 543f76281e7480b20800000000000000
+      internalID: 3100807377325650757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_20
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7aa1cd9c7282970800000000000000
+      internalID: 8730271625592350719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_21
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb54dd7de9de36120800000000000000
+      internalID: 2406027892428195262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_22
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a8f392e3520e0f0800000000000000
+      internalID: -1089830160913429908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_23
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894ca06116c1a4900800000000000000
+      internalID: 669378697925149848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_24
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390cf4065059a4af0800000000000000
+      internalID: -411352565627764589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_25
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646ce45c421dba620800000000000000
+      internalID: 2786550750318085702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_26
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f07ebc5c4025910800000000000000
+      internalID: 1824526046614458270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_27
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a11494aca3b0ba0800000000000000
+      internalID: -6121734627993249166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_28
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 416f3a8dbe5652ef0800000000000000
+      internalID: -133588550311217644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_29
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b412f9230d7c5c00800000000000000
+      internalID: 890724278854620342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_30
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ed7b3f4239d4580800000000000000
+      internalID: -8841248706541396372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_31
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d2d0875f209fa5e0800000000000000
+      internalID: -1896138385093766448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_32
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 868867ce0d5a19200800000000000000
+      internalID: 185111376437872744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_33
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a27578c84cbb5d0800000000000000
+      internalID: -3045624615140906395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_34
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f9ccfb5558630b10800000000000000
+      internalID: 1946514179778988534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_35
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 0
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932b9de07eba713d0800000000000000
+      internalID: -3235928798367468999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_line_1_36
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 0
+        width: 32
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04794719789309360800000000000000
+      internalID: 7174297460824905536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      divine_line_1_0: 4998053106673080456
+      divine_line_1_1: 1691275955380053344
+      divine_line_1_10: 1972361059304673188
+      divine_line_1_11: 4936356126351624306
+      divine_line_1_12: 2395672203677645810
+      divine_line_1_13: 2176837264491768646
+      divine_line_1_14: -1338502327325468026
+      divine_line_1_15: 8198171583874944336
+      divine_line_1_16: -1463236011029920529
+      divine_line_1_17: 1073073808187587983
+      divine_line_1_18: -1229212828953290446
+      divine_line_1_19: 3100807377325650757
+      divine_line_1_2: 6498404882213584094
+      divine_line_1_20: 8730271625592350719
+      divine_line_1_21: 2406027892428195262
+      divine_line_1_22: -1089830160913429908
+      divine_line_1_23: 669378697925149848
+      divine_line_1_24: -411352565627764589
+      divine_line_1_25: 2786550750318085702
+      divine_line_1_26: 1824526046614458270
+      divine_line_1_27: -6121734627993249166
+      divine_line_1_28: -133588550311217644
+      divine_line_1_29: 890724278854620342
+      divine_line_1_3: -3229792331134029402
+      divine_line_1_30: -8841248706541396372
+      divine_line_1_31: -1896138385093766448
+      divine_line_1_32: 185111376437872744
+      divine_line_1_33: -3045624615140906395
+      divine_line_1_34: 1946514179778988534
+      divine_line_1_35: -3235928798367468999
+      divine_line_1_36: 7174297460824905536
+      divine_line_1_4: -9213413523901176176
+      divine_line_1_5: 3074775198481647397
+      divine_line_1_6: -5925959275233423722
+      divine_line_1_7: 4191440808001161885
+      divine_line_1_8: 391068090649855284
+      divine_line_1_9: 7877060137797659296
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,26 @@
+icon-claim.png
+size:444,444
+filter:Linear,Linear
+scale:0.5
+[merge]box1
+bounds:161,362,65,80
+box2
+bounds:266,369,73,36
+rotate:270
+box3
+bounds:223,372,70,56
+offsets:0,0,70,78
+rotate:270
+box4 back
+bounds:303,373,69,31
+rotate:90
+card 1
+bounds:408,394,34,48
+card 2
+bounds:372,394,34,48
+card 3
+bounds:336,393,34,49
+light up
+bounds:2,334,82,108
+star glow
+bounds:84,367,75,75

@@ -1,0 +1,515 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Common_Strings_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: ed433ef47b9dd48208af308ca47597f7, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 9417584284786698
+    m_Localized: Sell {0} cards for ${1}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584284786697
+    m_Localized: Instant sell
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584284786696
+    m_Localized: The Collector offer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584284786695
+    m_Localized: Sell me
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584284786694
+    m_Localized: Pick me
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584284786693
+    m_Localized: Selected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584284786692
+    m_Localized: View
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584284786691
+    m_Localized: Loading... {0}%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787909312270004
+    m_Localized: 'Cards lost:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787909312270003
+    m_Localized: 'Loss value:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787909312270002
+    m_Localized: 'Cards:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787909312270001
+    m_Localized: 'Total FMV:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584284786690
+    m_Localized: Survived
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907967090001
+    m_Localized: Processing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282409307201536
+    m_Localized: Withdraw
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584280592384
+    m_Localized: Cancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204001
+    m_Localized: Join
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204002
+    m_Localized: Next
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204003
+    m_Localized: Play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204004
+    m_Localized: You
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204005
+    m_Localized: Host
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204006
+    m_Localized: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204007
+    m_Localized: My Wallet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204008
+    m_Localized: My Bag
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204009
+    m_Localized: Withdrawing...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584280592385
+    m_Localized: Depositing...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204013
+    m_Localized: Coming soon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204014
+    m_Localized: Copied to clipboard.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584280592386
+    m_Localized: Loading card details...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787905251758001
+    m_Localized: 'Grading Company: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787905251758002
+    m_Localized: 'Grading Id: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584284786688
+    m_Localized: Selected by {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000034
+    m_Localized: Retry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000035
+    m_Localized: Save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000036
+    m_Localized: Share
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000037
+    m_Localized: All
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584284786689
+    m_Localized: Claim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282397227606016
+    m_Localized: Deposit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282383625478144
+    m_Localized: Back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278854609395712
+    m_Localized: 'Location:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278827073789952
+    m_Localized: 'Vault ID:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278793808764928
+    m_Localized: 'Vault:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278773692882944
+    m_Localized: Vault Details
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278736996917248
+    m_Localized: 'Blockchain:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278705686437888
+    m_Localized: 'Token ID:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278655065382912
+    m_Localized: Contract Info
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278605388046336
+    m_Localized: 'Pop report:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278565701541888
+    m_Localized: 'Last gem:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278529030742016
+    m_Localized: 'Grade qualifiers:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204012
+    m_Localized: '{0} Card'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278493597261824
+    m_Localized: 'Gem rate:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278451134128128
+    m_Localized: 'Gem total:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278393995124736
+    m_Localized: Total Graded
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278334591197184
+    m_Localized: 'Population higher:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278306573246464
+    m_Localized: 'Grade population:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278279029252096
+    m_Localized: Population
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278238629715968
+    m_Localized: 'Set URL:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278179141902336
+    m_Localized: 'Gemrate UID:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278137744121856
+    m_Localized: 'Gemrate ID:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278094148526080
+    m_Localized: 'Gemrate grade:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278053715435520
+    m_Localized: 'Description:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278006357549056
+    m_Localized: 'Card name:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277799012130816
+    m_Localized: 'Serial:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277779256958976
+    m_Localized: 'Set:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277701062549504
+    m_Localized: 'Year:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277653713051648
+    m_Localized: 'Category:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277644284256256
+    m_Localized: 'Type:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277564105940992
+    m_Localized: Metadata
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277515531706368
+    m_Localized: 'Authenticated:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277490667872256
+    m_Localized: 'Generic Grade:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277451342077952
+    m_Localized: 'Grade:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277425022820352
+    m_Localized: Grading
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277333784125440
+    m_Localized: 'Grading ID:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 276393890930688
+    m_Localized: 'Grading company:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 276356054114304
+    m_Localized: Insured value
+    m_Metadata:
+      m_Items: []
+  - m_Id: 275162791403520
+    m_Localized: Wave
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95306113024
+    m_Localized: Yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000033
+    m_Localized: Withdrew
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000032
+    m_Localized: Waiting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000031
+    m_Localized: Value
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7612379684864
+    m_Localized: Try Again
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000030
+    m_Localized: Transaction failed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000029
+    m_Localized: Total Value
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000028
+    m_Localized: Total ticket
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000027
+    m_Localized: Ticket
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000026
+    m_Localized: The Data
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000025
+    m_Localized: Tap anywhere to close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000024
+    m_Localized: 'Table address:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000023
+    m_Localized: 'Server seed:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000022
+    m_Localized: Option A
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95310307328
+    m_Localized: OK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000021
+    m_Localized: Newest
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000020
+    m_Localized: Low to High
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95310307329
+    m_Localized: Loading...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000019
+    m_Localized: Invalid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000018
+    m_Localized: In Table
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000017
+    m_Localized: In Queue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000016
+    m_Localized: High to Low
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000015
+    m_Localized: 'Hashed server seed:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000014
+    m_Localized: Game log
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000013
+    m_Localized: 'Game ID:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000012
+    m_Localized: 'Game address:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000011
+    m_Localized: Finalizing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000010
+    m_Localized: 'EOS block number:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000009
+    m_Localized: 'EOS block hash:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000008
+    m_Localized: Destroy ticket
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000007
+    m_Localized: Destroy card
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000006
+    m_Localized: Deposited
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000005
+    m_Localized: Confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000004
+    m_Localized: Column
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7612396462080
+    m_Localized: Close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000003
+    m_Localized: Claimable
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000002
+    m_Localized: Card
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000001
+    m_Localized: Canceled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10100187656609792
+    m_Localized: Lost in Match
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10100187685969920
+    m_Localized: Returned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10100187685969921
+    m_Localized: Fee Offset
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10100187685969922
+    m_Localized: Withdrawn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10105351314595840
+    m_Localized: MMM d, yyyy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10105351314595841
+    m_Localized: d MMM yyyy, HH:mm 'UTC'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10120410128441344
+    m_Localized: ON
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10120410149412864
+    m_Localized: OFF
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129209744678912
+    m_Localized: Resume
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

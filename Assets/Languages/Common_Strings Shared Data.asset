@@ -1,0 +1,520 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Common_Strings Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Common_Strings
+  m_TableCollectionNameGuidString: ed433ef47b9dd48208af308ca47597f7
+  m_Entries:
+  - m_Id: 8000000000001
+    m_Key: CANCELED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000002
+    m_Key: CARD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000003
+    m_Key: CLAIMABLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7612396462080
+    m_Key: CLOSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000004
+    m_Key: COLUMN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000005
+    m_Key: CONFIRM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000006
+    m_Key: DEPOSITED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000007
+    m_Key: DESTROY_CARD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000008
+    m_Key: DESTROY_TICKET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000009
+    m_Key: EOS_BLOCK_HASH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000010
+    m_Key: EOS_BLOCK_NUMBER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000011
+    m_Key: FINALIZING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000012
+    m_Key: GAME_ADDRESS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000013
+    m_Key: GAME_ID
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000014
+    m_Key: GAME_LOG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000015
+    m_Key: HASHED_SERVER_SEED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000016
+    m_Key: HIGH_TO_LOW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000017
+    m_Key: IN_QUEUE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000018
+    m_Key: IN_TABLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000019
+    m_Key: INVALID
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95310307329
+    m_Key: LOADING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000020
+    m_Key: LOW_TO_HIGH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000021
+    m_Key: NEWEST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95310307328
+    m_Key: OK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000022
+    m_Key: OPTION_A
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000023
+    m_Key: SERVER_SEED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000024
+    m_Key: TABLE_ADDRESS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000025
+    m_Key: TAP_ANYWHERE_TO_CLOSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000026
+    m_Key: THE_DATA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000027
+    m_Key: TICKET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000028
+    m_Key: TOTAL_TICKET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000029
+    m_Key: TOTAL_VALUE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000030
+    m_Key: TRANSACTION_FAILED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7612379684864
+    m_Key: TRY_AGAIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000031
+    m_Key: VALUE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000032
+    m_Key: WAITING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000033
+    m_Key: WITHDREW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95306113024
+    m_Key: YES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 275162791403520
+    m_Key: WAVE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 276356054114304
+    m_Key: INSURED_VALUE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 276393890930688
+    m_Key: GRADING_COMPANY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277333784125440
+    m_Key: GRADING_ID
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277425022820352
+    m_Key: GRADING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277451342077952
+    m_Key: GRADE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277490667872256
+    m_Key: GENERIC_GRADE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277515531706368
+    m_Key: AUTHENTICATED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277564105940992
+    m_Key: METADATA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277644284256256
+    m_Key: TYPE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277653713051648
+    m_Key: CATEGORY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277701062549504
+    m_Key: YEAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277779256958976
+    m_Key: SET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 277799012130816
+    m_Key: SERIAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278006357549056
+    m_Key: CARD_NAME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278053715435520
+    m_Key: DESCRIPTION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278094148526080
+    m_Key: GEMRATE_GRADE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278137744121856
+    m_Key: GEMRATE_ID
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278179141902336
+    m_Key: GEMRATE_UID
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278238629715968
+    m_Key: SET_URL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278279029252096
+    m_Key: POPULATION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278306573246464
+    m_Key: GRADE_POPULATION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278334591197184
+    m_Key: POPULATION_HIGHER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278393995124736
+    m_Key: TOTAL_GRADED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278451134128128
+    m_Key: GEM_TOTAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278493597261824
+    m_Key: GEM_RATE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278529030742016
+    m_Key: GRADE_QUALIFIERS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278565701541888
+    m_Key: LAST_GEM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278605388046336
+    m_Key: POP_REPORT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278655065382912
+    m_Key: CONTRACT_INFO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278705686437888
+    m_Key: TOKEN_ID
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278736996917248
+    m_Key: BLOCKCHAIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278773692882944
+    m_Key: VAULT_DETAILS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278793808764928
+    m_Key: VAULT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278827073789952
+    m_Key: VAULT_ID
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278854609395712
+    m_Key: LOCATION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282383625478144
+    m_Key: BACK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282397227606016
+    m_Key: DEPOSIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282409307201536
+    m_Key: WITHDRAW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584280592384
+    m_Key: CANCEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204001
+    m_Key: JOIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204002
+    m_Key: NEXT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204003
+    m_Key: PLAY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204004
+    m_Key: YOU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204005
+    m_Key: HOST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204006
+    m_Key: SETTINGS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204007
+    m_Key: MY_WALLET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204008
+    m_Key: MY_BAG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204009
+    m_Key: WITHDRAWING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584280592385
+    m_Key: DEPOSITING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204012
+    m_Key: CARD_COUNT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204013
+    m_Key: COMING_SOON
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787904313204014
+    m_Key: COPIED_TO_CLIPBOARD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584280592386
+    m_Key: LOADING_CARD_DETAILS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787905251758001
+    m_Key: GRADING_COMPANY_LABEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787905251758002
+    m_Key: GRADING_ID_LABEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584284786688
+    m_Key: SELECTED_BY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000034
+    m_Key: RETRY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000035
+    m_Key: SAVE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000036
+    m_Key: SHARE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8000000000037
+    m_Key: ALL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584284786689
+    m_Key: CLAIM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787907967090001
+    m_Key: PROCESSING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584284786690
+    m_Key: SURVIVED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787909312270001
+    m_Key: TOTAL_FMV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787909312270002
+    m_Key: CARDS_LABEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787909312270003
+    m_Key: LOSS_VALUE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787909312270004
+    m_Key: CARDS_LOST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584284786691
+    m_Key: LOADING_PERCENT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584284786692
+    m_Key: VIEW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584284786693
+    m_Key: SELECTED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584284786694
+    m_Key: PICK_ME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584284786695
+    m_Key: SELL_ME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584284786696
+    m_Key: COLLECTOR_OFFER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584284786697
+    m_Key: INSTANT_SELL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9417584284786698
+    m_Key: SELL_CARD_FOR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10100187656609792
+    m_Key: LOST_IN_MATCH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10100187685969920
+    m_Key: RETURNED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10100187685969921
+    m_Key: FEE_OFFSET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10100187685969922
+    m_Key: WITHDRAWN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10105351314595840
+    m_Key: DATE_FORMAT_SHORT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10105351314595841
+    m_Key: DATETIME_FORMAT_UTC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10120410128441344
+    m_Key: ON
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10120410149412864
+    m_Key: OFF
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10129209744678912
+    m_Key: RESUME
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1404809237475623217
+  references:
+    version: 2
+    RefIds:
+    - rid: 1404809237475623217
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1787824662928

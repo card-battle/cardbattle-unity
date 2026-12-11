@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" package="fun.thecollector" android:versionCode="1" android:versionName="1.0">
+  <!-- This app holds wallet session material in PlayerPrefs (a SharedPreferences file), so it
+       must never leave the device through a backup. allowBackup=false covers cloud backup and
+       `adb backup`; dataExtractionRules covers device-to-device transfer on API 31+. -->
+  <!-- Android 11+ package visibility: without this, setPackage("app.phantom") fails to resolve
+       even when Phantom IS installed, so the targeted intent in MwaChooserHelper.launchTargeted
+       would silently fall back to a browser — the exact leak it exists to prevent. -->
+  <!-- And without the <intent> below, PackageManager.queryIntentActivities (MwaChooserHelper
+       .queryWalletPackages) sees only the package declared above, so the in-app wallet picker
+       would list Phantom alone on any device running API 30+. -->
+  <queries>
+    <package android:name="app.phantom" />
+    <!-- Backpack, both install ids. Today it is visible anyway through the solana-wallet
+         <intent> below — a scheme it declares but never implements. The day it stops declaring
+         it, we lose visibility, both setPackage calls fail, and the connect URL (carrying
+         dapp_encryption_public_key) falls back to Application.OpenURL, i.e. a browser. -->
+    <package android:name="app.backpack.mobile" />
+    <package android:name="app.backpack.mobile.standalone" />
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="solana-wallet" />
+    </intent>
+  </queries>
+  <application android:label="@string/app_name" android:icon="@drawable/app_icon" android:allowBackup="false" android:dataExtractionRules="@xml/data_extraction_rules">
+    <!-- The MessagingUnityPlayerActivity is a class that extends
+         UnityPlayerActivity to work around a known issue when receiving
+         notification data payloads in the background. -->
+    <activity android:name="com.google.firebase.MessagingUnityPlayerActivity" android:theme="@style/BaseUnityGameActivityTheme" android:exported="true" android:launchMode="singleTask" android:configChanges="fontScale|keyboard|keyboardHidden|locale|mnc|mcc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|uiMode|touchscreen">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+      <!-- App Link for invite join links (ServerConfig's "Deeplink" entry) — autoVerify requires
+           assetlinks.json hosted at each host below, listing this app's signing cert SHA256. -->
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https" android:host="thecollector.fun" android:pathPrefix="/join" />
+        <data android:scheme="https" android:host="b05-dev.thecollector.fun" android:pathPrefix="/join" />
+      </intent-filter>
+      <!-- Phantom Deeplinks callback. Must stay byte-identical to
+           solanaWalletAdapterOptions.phantomWalletOptions.deeplinkUrlScheme in Bootstrap.unity —
+           Phantom returns to "thecollector://onPhantomConnected|messageSigned|transactionSigned|
+           allTransactionsSigned", and if nothing claims that scheme Android drops the
+           intent, Application.deepLinkActivated never fires, and the wallet round-trip only ends
+           on PhantomDeepLink's own timeout. Nothing sends a disconnect deeplink any more, so an
+           arriving "thecollector://disconnect" can only be unsolicited and is dropped with a WARN
+           (PATCHES.md #41). No android:host on purpose: all four callbacks use a
+           different host, and no autoVerify either — this is a private custom scheme, not an App
+           Link, so there is no assetlinks.json for it (unlike the /join filter above). -->
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="thecollector" />
+      </intent-filter>
+      <meta-data android:name="unityplayer.UnityActivity" android:value="true" />
+    </activity>
+    <!-- Asks WHICH wallet via ACTION_PICK_ACTIVITY (PATCHES.md, "P13"). Transparent: it draws
+         nothing. configChanges mirrors the Unity activity's, so a rotation cannot recreate it
+         while the system picker is on top and re-ask. -->
+    <activity android:name="com.solana.unity.mwa.WalletPickActivity" android:exported="false" android:theme="@android:style/Theme.Translucent.NoTitleBar" android:configChanges="fontScale|keyboard|keyboardHidden|locale|mnc|mcc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|uiMode|touchscreen" />
+    <service android:name="com.google.firebase.messaging.MessageForwardingService" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="true">
+    </service>
+  </application>
+</manifest>

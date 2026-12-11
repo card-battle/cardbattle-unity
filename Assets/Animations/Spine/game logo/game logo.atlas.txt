@@ -1,0 +1,132 @@
+game logo.png
+size:4096,2048
+filter:Linear,Linear
+pma:true
+_1_text_C
+bounds:5,599,411,477
+offsets:196,323,2672,1202
+rotate:90
+_1_text_C - Copy
+bounds:1795,582,411,477
+offsets:196,323,2672,1202
+rotate:90
+_2_text_O
+bounds:1365,520,383,430
+offsets:516,344,2672,1202
+rotate:270
+_2_text_O - Copy
+bounds:461,541,383,430
+offsets:516,344,2672,1202
+rotate:270
+_3_text_L
+bounds:1219,257,290,456
+offsets:818,403,2672,1202
+rotate:270
+_3_text_L - Copy
+bounds:2044,293,290,456
+offsets:818,403,2672,1202
+rotate:90
+_4_text_L
+bounds:2007,136,245,383
+offsets:1034,423,2672,1202
+rotate:270
+_4_text_L - Copy
+bounds:2444,120,245,383
+offsets:1034,423,2672,1202
+rotate:270
+_5_text_E
+bounds:2256,526,320,391
+offsets:1195,459,2672,1202
+_5_text_E - Copy
+bounds:3036,413,320,391
+offsets:1195,459,2672,1202
+rotate:90
+_6_text_C
+bounds:2574,289,332,389
+offsets:1405,436,2672,1202
+rotate:270
+_6_text_C - Copy
+bounds:683,276,332,389
+offsets:1405,436,2672,1202
+rotate:90
+_6_text_R
+bounds:329,231,325,378
+offsets:1628,447,2672,1202
+_6_text_R - Copy
+bounds:2993,119,325,378
+offsets:1628,447,2672,1202
+rotate:270
+_7_text_O
+bounds:1674,292,339,387
+offsets:1845,416,2672,1202
+rotate:270
+_7_text_O - Copy
+bounds:2,291,339,387
+offsets:1845,416,2672,1202
+rotate:270
+_8_text_R
+bounds:891,533,322,476
+offsets:2071,327,2672,1202
+rotate:90
+_8_text_R - Copy
+bounds:2590,607,322,476
+offsets:2071,327,2672,1202
+rotate:90
+_The
+bounds:3372,256,506,277
+offsets:339,736,2672,1202
+_The - Copy
+bounds:3416,438,542,295
+offsets:314,730,2672,1202
+_card blue
+bounds:3363,4,219,312
+offsets:1929,667,2672,1202
+_card blue - Copy
+bounds:1313,45,219,312
+offsets:1929,667,2672,1202
+rotate:90
+_card orange
+bounds:3730,39,321,364
+offsets:2092,602,2672,1202
+rotate:270
+_card orange - Copy
+bounds:20,2,321,364
+offsets:2092,602,2672,1202
+rotate:270
+_card pupple
+bounds:940,58,267,376
+offsets:2002,633,2672,1202
+rotate:270
+_card pupple - Copy
+bounds:1637,44,267,376
+offsets:2002,633,2672,1202
+rotate:90
+circle
+bounds:3933,379,161,161
+star
+bounds:2,1090,53,52
+star line
+bounds:1503,1070,73,72
+swiip
+bounds:3066,735,213,940
+rotate:90
+wave blue
+bounds:626,898,1364,244
+offsets:216,199,2672,1202
+rotate:180
+wave blue - Copy
+bounds:2,855,1437,287
+offsets:195,179,2672,1202
+wave orange
+bounds:1145,1023,714,119
+offsets:1350,260,2672,1202
+wave orange - Copy
+bounds:3212,952,782,190
+offsets:1310,220,2672,1202
+wave pupple
+bounds:2355,950,1073,192
+offsets:984,236,2672,1202
+rotate:180
+wave pupple - Copy
+bounds:1938,872,1129,270
+offsets:955,197,2672,1202

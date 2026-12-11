@@ -1,0 +1,61 @@
+arena.png
+size:3924,3924
+filter:Linear,Linear
+scale:0.5
+Line led 1
+bounds:1175,3889,47,30
+Line led 2
+bounds:1193,3894,36,25
+arena base 2
+bounds:1922,3538,381,282
+rotate:90
+arena_logo
+bounds:3326,3748,171,49
+rotate:90
+base
+bounds:2,3473,589,446
+buidling down
+bounds:1612,3560,359,308
+rotate:90
+buidling top
+bounds:1267,3571,348,343
+rotate:90
+building down shadow
+bounds:2206,3597,312,322
+building top shadow
+bounds:2520,3640,279,234
+rotate:90
+card_01
+bounds:3159,3791,78,128
+card_02
+bounds:3083,3774,74,145
+card_03
+bounds:3377,3814,77,105
+card_04
+bounds:3239,3815,85,104
+card_05
+bounds:3507,3831,76,88
+card_06
+bounds:2978,3796,103,123
+card_07
+bounds:3660,3833,65,86
+colume light
+bounds:593,3532,387,673
+rotate:90
+pokemon 1
+bounds:2756,3787,132,105
+rotate:90
+pokemon 2
+bounds:2863,3804,113,115
+swip
+bounds:3456,3760,49,159
+text_s
+bounds:3797,3846,62,73
+text_s glow
+bounds:3585,3836,73,83
+text_v
+bounds:3861,3859,60,58
+rotate:90
+text_v glow
+bounds:3727,3849,70,68
+rotate:90

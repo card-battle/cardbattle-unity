@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5cf5840df3ac4223bfb051316d6cd64, type: 3}
+  m_Name: SoundSetting
+  m_EditorClassIdentifier: AGame.Core::AGame.Core.SoundSetting
+  AllowLoop: 1
+  BGM: battle5
+  SavePath: /Resources/Configs
+  SoundData:
+  - Name: advance_suc
+    Path: Assets/Audio/advance_suc.mp3
+    Volume: 1
+  - Name: battle1
+    Path: Assets/Audio/battle1.mp3
+    Volume: 0.5
+  - Name: battle5
+    Path: Assets/Audio/battle5.mp3
+    Volume: 0.5
+  - Name: click
+    Path: Assets/Audio/click.mp3
+    Volume: 1
+  - Name: close
+    Path: Assets/Audio/close.mp3
+    Volume: 1
+  - Name: countdown_tick
+    Path: Assets/Audio/countdown_tick.wav
+    Volume: 1
+  - Name: guide
+    Path: Assets/Audio/guide.mp3
+    Volume: 1
+  - Name: mascot_attack
+    Path: Assets/Audio/mascot_attack.mp3
+    Volume: 1
+  - Name: game_result
+    Path: Assets/Audio/game_result.mp3
+    Volume: 1
+  - Name: card_claim
+    Path: Assets/Audio/card_claim.mp3
+    Volume: 1

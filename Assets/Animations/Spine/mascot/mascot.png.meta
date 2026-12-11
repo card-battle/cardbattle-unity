@@ -1,0 +1,2730 @@
+fileFormatVersion: 2
+guid: 4d67854d26cc64ede9ae919618961e21
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3978659664173842694
+    second: mascot_0
+  - first:
+      213: -2316462028977299531
+    second: mascot_1
+  - first:
+      213: 3792748746676035705
+    second: mascot_2
+  - first:
+      213: -6726116174668759687
+    second: mascot_3
+  - first:
+      213: -7250637803364851156
+    second: mascot_4
+  - first:
+      213: -5601415268255914446
+    second: mascot_5
+  - first:
+      213: -833341923843482394
+    second: mascot_6
+  - first:
+      213: -1382754867987488505
+    second: mascot_7
+  - first:
+      213: -7826389553127436172
+    second: mascot_8
+  - first:
+      213: 1708491380564062268
+    second: mascot_9
+  - first:
+      213: -6733575211530071347
+    second: mascot_10
+  - first:
+      213: -1876517557296040296
+    second: mascot_11
+  - first:
+      213: 8103454160611126427
+    second: mascot_12
+  - first:
+      213: -2966108499540608786
+    second: mascot_13
+  - first:
+      213: 4911722662679966353
+    second: mascot_14
+  - first:
+      213: -3001839120632119361
+    second: mascot_15
+  - first:
+      213: -950264045866372553
+    second: mascot_16
+  - first:
+      213: -6957572556531079688
+    second: mascot_17
+  - first:
+      213: 3073744279744521410
+    second: mascot_18
+  - first:
+      213: 6907021597406470789
+    second: mascot_19
+  - first:
+      213: 2577050005528490787
+    second: mascot_20
+  - first:
+      213: -3397693492313686590
+    second: mascot_21
+  - first:
+      213: 3525798740157807738
+    second: mascot_22
+  - first:
+      213: 8321494452996677708
+    second: mascot_23
+  - first:
+      213: -5722755457582670522
+    second: mascot_24
+  - first:
+      213: 2382722586091100083
+    second: mascot_25
+  - first:
+      213: -4919054344785817669
+    second: mascot_26
+  - first:
+      213: -3244527365395927712
+    second: mascot_27
+  - first:
+      213: -4599765049900588017
+    second: mascot_28
+  - first:
+      213: 3790010273138875897
+    second: mascot_29
+  - first:
+      213: 1696906074212042364
+    second: mascot_30
+  - first:
+      213: 8110714132065806701
+    second: mascot_31
+  - first:
+      213: 2958670018650050224
+    second: mascot_32
+  - first:
+      213: -5042273225778047308
+    second: mascot_33
+  - first:
+      213: 523064368105878272
+    second: mascot_34
+  - first:
+      213: -8721609061780018992
+    second: mascot_35
+  - first:
+      213: -4423316926676483462
+    second: mascot_36
+  - first:
+      213: 6009678338077771940
+    second: mascot_37
+  - first:
+      213: 3790019863083627720
+    second: mascot_38
+  - first:
+      213: 9004094957189553413
+    second: mascot_39
+  - first:
+      213: 3800347506606044660
+    second: mascot_40
+  - first:
+      213: 5710802294332571640
+    second: mascot_41
+  - first:
+      213: 1906224028248454587
+    second: mascot_42
+  - first:
+      213: 2840726910969043499
+    second: mascot_43
+  - first:
+      213: 2171178058680056910
+    second: mascot_44
+  - first:
+      213: 5411547663773396984
+    second: mascot_45
+  - first:
+      213: -5558957130011879781
+    second: mascot_46
+  - first:
+      213: -8556464344457072079
+    second: mascot_47
+  - first:
+      213: -7454602332363159749
+    second: mascot_48
+  - first:
+      213: 3291311938570926809
+    second: mascot_49
+  - first:
+      213: -1146692653998071010
+    second: mascot_50
+  - first:
+      213: 7491910024147114478
+    second: mascot_51
+  - first:
+      213: 3097935445115487683
+    second: mascot_52
+  - first:
+      213: 7918747796492893579
+    second: mascot_53
+  - first:
+      213: 8915451568677732458
+    second: mascot_54
+  - first:
+      213: -7311798779237210807
+    second: mascot_55
+  - first:
+      213: -1823089632150979800
+    second: mascot_56
+  - first:
+      213: 1116626835334859546
+    second: mascot_57
+  - first:
+      213: -6064495107320368918
+    second: mascot_58
+  - first:
+      213: 142232585373318748
+    second: mascot_59
+  - first:
+      213: 3063914457515658938
+    second: mascot_60
+  - first:
+      213: 8880928447751763593
+    second: mascot_61
+  - first:
+      213: 8794837136742342692
+    second: mascot_62
+  - first:
+      213: -4135255593261841141
+    second: mascot_63
+  - first:
+      213: 8698168981186428272
+    second: mascot_64
+  - first:
+      213: 1496272501258512779
+    second: mascot_65
+  - first:
+      213: -7914672737957587749
+    second: mascot_66
+  - first:
+      213: -5777722242063030482
+    second: mascot_67
+  - first:
+      213: -5749751817254246259
+    second: mascot_68
+  - first:
+      213: 5030481070834904993
+    second: mascot_69
+  - first:
+      213: -2084060007389580066
+    second: mascot_70
+  - first:
+      213: 7868280898674982499
+    second: mascot_71
+  - first:
+      213: -2343123262851575423
+    second: mascot_72
+  - first:
+      213: -9175013102680695370
+    second: mascot_73
+  - first:
+      213: 2732145674623261073
+    second: mascot_74
+  - first:
+      213: 8111443535102832995
+    second: mascot_75
+  - first:
+      213: -4882514802700090598
+    second: mascot_76
+  - first:
+      213: 2254957398617343110
+    second: mascot_77
+  - first:
+      213: -1062738891155468340
+    second: mascot_78
+  - first:
+      213: -6553068396435340381
+    second: mascot_79
+  - first:
+      213: 6231986840282154753
+    second: mascot_80
+  - first:
+      213: -737154758750783909
+    second: mascot_81
+  - first:
+      213: -191971298956275645
+    second: mascot_82
+  - first:
+      213: 1024398236079248555
+    second: mascot_83
+  - first:
+      213: 5431467119840863887
+    second: mascot_84
+  - first:
+      213: -2284085023646132646
+    second: mascot_85
+  - first:
+      213: -44439967523721006
+    second: mascot_86
+  - first:
+      213: -1821523856193618239
+    second: mascot_87
+  - first:
+      213: -9096694166555356976
+    second: mascot_88
+  - first:
+      213: 177344352437764570
+    second: mascot_89
+  - first:
+      213: -5170648264021111354
+    second: mascot_90
+  - first:
+      213: 2120026323776287599
+    second: mascot_91
+  - first:
+      213: 504209008398884313
+    second: mascot_92
+  - first:
+      213: -3776479703376839956
+    second: mascot_93
+  - first:
+      213: -143065395969501608
+    second: mascot_94
+  - first:
+      213: -7404521786287406293
+    second: mascot_95
+  - first:
+      213: 1529539344704614345
+    second: mascot_96
+  - first:
+      213: 4238661727226229736
+    second: mascot_97
+  - first:
+      213: 1948700721770075955
+    second: mascot_98
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 12
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mascot_0
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 3187
+        width: 145
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe3eb28d16f8c8c0800000000000000
+      internalID: -3978659664173842694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_1
+      rect:
+        serializedVersion: 2
+        x: 1911
+        y: 3205
+        width: 229
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf902bce064adfd0800000000000000
+      internalID: -2316462028977299531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_2
+      rect:
+        serializedVersion: 2
+        x: 2190
+        y: 3154
+        width: 367
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 970eee7e3ec82a430800000000000000
+      internalID: 3792748746676035705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_3
+      rect:
+        serializedVersion: 2
+        x: 2668
+        y: 3154
+        width: 224
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97dfbd2c9f808a2a0800000000000000
+      internalID: -6726116174668759687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_4
+      rect:
+        serializedVersion: 2
+        x: 3168
+        y: 3083
+        width: 250
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c226b67555f806b90800000000000000
+      internalID: -7250637803364851156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_5
+      rect:
+        serializedVersion: 2
+        x: 3465
+        y: 3089
+        width: 437
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2362828bd76c342b0800000000000000
+      internalID: -5601415268255914446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_6
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 3046
+        width: 439
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec5edc7fef5f64f0800000000000000
+      internalID: -833341923843482394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_7
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 3042
+        width: 435
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701e92216c77fcce0800000000000000
+      internalID: -1382754867987488505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_8
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 3033
+        width: 425
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 470d20cda24136390800000000000000
+      internalID: -7826389553127436172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_9
+      rect:
+        serializedVersion: 2
+        x: 2527
+        y: 3002
+        width: 392
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c307650dbd7c5b710800000000000000
+      internalID: 1708491380564062268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_10
+      rect:
+        serializedVersion: 2
+        x: 2911
+        y: 2810
+        width: 704
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2df5865098d82a0800000000000000
+      internalID: -6733575211530071347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_11
+      rect:
+        serializedVersion: 2
+        x: 3615
+        y: 2816
+        width: 294
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896f59e493545f5e0800000000000000
+      internalID: -1876517557296040296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_12
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 2901
+        width: 295
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c23e800a0457070800000000000000
+      internalID: 8103454160611126427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_13
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 2935
+        width: 76
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee87d97e80446d6d0800000000000000
+      internalID: -2966108499540608786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_14
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 2899
+        width: 169
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19276400db1f92440800000000000000
+      internalID: 4911722662679966353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_15
+      rect:
+        serializedVersion: 2
+        x: 2251
+        y: 2891
+        width: 166
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbff9d569335756d0800000000000000
+      internalID: -3001839120632119361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_16
+      rect:
+        serializedVersion: 2
+        x: 2424
+        y: 2881
+        width: 125
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7323f4f82ebffc2f0800000000000000
+      internalID: -950264045866372553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_17
+      rect:
+        serializedVersion: 2
+        x: 2673
+        y: 2848
+        width: 129
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f565f46f9cb17f90800000000000000
+      internalID: -6957572556531079688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_18
+      rect:
+        serializedVersion: 2
+        x: 3915
+        y: 2618
+        width: 146
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4af84132228aa20800000000000000
+      internalID: 3073744279744521410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_19
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 2511
+        width: 388
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5822d514c8baadf50800000000000000
+      internalID: 6907021597406470789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_20
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 2511
+        width: 385
+        height: 383
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323b1f3835583c320800000000000000
+      internalID: 2577050005528490787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_21
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 2511
+        width: 386
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd7cfe35c7f8d0d0800000000000000
+      internalID: -3397693492313686590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_22
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 2511
+        width: 380
+        height: 379
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c30a016472ee030800000000000000
+      internalID: 3525798740157807738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_23
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 2511
+        width: 382
+        height: 376
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c402047ad13eb7370800000000000000
+      internalID: 8321494452996677708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_24
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 2511
+        width: 379
+        height: 370
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d5b565b30b490b0800000000000000
+      internalID: -5722755457582670522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_25
+      rect:
+        serializedVersion: 2
+        x: 2301
+        y: 2511
+        width: 372
+        height: 370
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7924e5191211120800000000000000
+      internalID: 2382722586091100083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_26
+      rect:
+        serializedVersion: 2
+        x: 2673
+        y: 2511
+        width: 335
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf033cb2220cbbb0800000000000000
+      internalID: -4919054344785817669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_27
+      rect:
+        serializedVersion: 2
+        x: 3013
+        y: 2422
+        width: 392
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06daa892d8f19f2d0800000000000000
+      internalID: -3244527365395927712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_28
+      rect:
+        serializedVersion: 2
+        x: 3423
+        y: 2421
+        width: 396
+        height: 383
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f042b66ce0a5a20c0800000000000000
+      internalID: -4599765049900588017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_29
+      rect:
+        serializedVersion: 2
+        x: 3742
+        y: 2789
+        width: 52
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd16895342d89430800000000000000
+      internalID: 3790010273138875897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_30
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 2131
+        width: 374
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c768c9a751f9c8710800000000000000
+      internalID: 1696906074212042364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_31
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 2225
+        width: 78
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69e58cd78b0f8070800000000000000
+      internalID: 8110714132065806701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_32
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 2127
+        width: 254
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be0c3dc4be4f0920800000000000000
+      internalID: 2958670018650050224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_33
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 2236
+        width: 79
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6590d573f360ab0800000000000000
+      internalID: -5042273225778047308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_34
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 2244
+        width: 81
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0037d9f754c424700800000000000000
+      internalID: 523064368105878272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_35
+      rect:
+        serializedVersion: 2
+        x: 2105
+        y: 2251
+        width: 80
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d826c274ce96f680800000000000000
+      internalID: -8721609061780018992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_36
+      rect:
+        serializedVersion: 2
+        x: 3013
+        y: 2009
+        width: 410
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72c970e0b83d92c0800000000000000
+      internalID: -4423316926676483462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_37
+      rect:
+        serializedVersion: 2
+        x: 3070
+        y: 2366
+        width: 46
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a84c7b9b9aa66350800000000000000
+      internalID: 6009678338077771940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_38
+      rect:
+        serializedVersion: 2
+        x: 3321
+        y: 2366
+        width: 81
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c436ce2cfad89430800000000000000
+      internalID: 3790019863083627720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_39
+      rect:
+        serializedVersion: 2
+        x: 3423
+        y: 2009
+        width: 409
+        height: 412
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d5b2768a8f4fc70800000000000000
+      internalID: 9004094957189553413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_40
+      rect:
+        serializedVersion: 2
+        x: 3839
+        y: 2119
+        width: 144
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f57b421ceb8db430800000000000000
+      internalID: 3800347506606044660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_41
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 2107
+        width: 175
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ffbd28fd68d04f40800000000000000
+      internalID: 5710802294332571640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_42
+      rect:
+        serializedVersion: 2
+        x: 3986
+        y: 2008
+        width: 108
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5301277a4447a10800000000000000
+      internalID: 1906224028248454587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_43
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1519
+        width: 418
+        height: 413
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ad330231a4c6720800000000000000
+      internalID: 2840726910969043499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_44
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1546
+        width: 330
+        height: 422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c3fb3e0f2912e10800000000000000
+      internalID: 2171178058680056910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_45
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 1544
+        width: 305
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ffee48bdeda91b40800000000000000
+      internalID: 5411547663773396984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_46
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 1731
+        width: 215
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b96540061fd9ad2b0800000000000000
+      internalID: -5558957130011879781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_47
+      rect:
+        serializedVersion: 2
+        x: 1582
+        y: 1552
+        width: 306
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13237574305514980800000000000000
+      internalID: -8556464344457072079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_48
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 1691
+        width: 223
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3702b5ccaeeb8890800000000000000
+      internalID: -7454602332363159749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_49
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 1567
+        width: 302
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dab58f15c61dad20800000000000000
+      internalID: 3291311938570926809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_50
+      rect:
+        serializedVersion: 2
+        x: 2201
+        y: 1664
+        width: 235
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1325eb4b112610f0800000000000000
+      internalID: -1146692653998071010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_51
+      rect:
+        serializedVersion: 2
+        x: 2571
+        y: 1567
+        width: 367
+        height: 386
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee91a7e197c98f760800000000000000
+      internalID: 7491910024147114478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_52
+      rect:
+        serializedVersion: 2
+        x: 3076
+        y: 1567
+        width: 372
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5433fafd31efa20800000000000000
+      internalID: 3097935445115487683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_53
+      rect:
+        serializedVersion: 2
+        x: 3578
+        y: 1588
+        width: 378
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8dbdd36a2b05ed60800000000000000
+      internalID: 7918747796492893579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_54
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 1057
+        width: 319
+        height: 425
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a604c3337fb0abb70800000000000000
+      internalID: 8915451568677732458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_55
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 1017
+        width: 436
+        height: 436
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9456e66ffb5478a90800000000000000
+      internalID: -7311798779237210807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_56
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 1109
+        width: 122
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b71f183a513b6e0800000000000000
+      internalID: -1823089632150979800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_57
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 1119
+        width: 115
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b8dcac03e0f7f00800000000000000
+      internalID: 1116626835334859546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_58
+      rect:
+        serializedVersion: 2
+        x: 1819
+        y: 1234
+        width: 84
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0331ab4d596dba0800000000000000
+      internalID: -6064495107320368918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_59
+      rect:
+        serializedVersion: 2
+        x: 2068
+        y: 1128
+        width: 106
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e79a668cf49f100800000000000000
+      internalID: 142232585373318748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_60
+      rect:
+        serializedVersion: 2
+        x: 2325
+        y: 1213
+        width: 99
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe876e37f5358a20800000000000000
+      internalID: 3063914457515658938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_61
+      rect:
+        serializedVersion: 2
+        x: 2578
+        y: 1170
+        width: 191
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986b7ebbe556f3b70800000000000000
+      internalID: 8880928447751763593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_62
+      rect:
+        serializedVersion: 2
+        x: 2731
+        y: 1105
+        width: 211
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 420e0f067c98d0a70800000000000000
+      internalID: 8794837136742342692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_63
+      rect:
+        serializedVersion: 2
+        x: 3087
+        y: 1091
+        width: 361
+        height: 377
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b054e2c82fe9c96c0800000000000000
+      internalID: -4135255593261841141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_64
+      rect:
+        serializedVersion: 2
+        x: 3608
+        y: 1049
+        width: 332
+        height: 421
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d30ff7a9a16b870800000000000000
+      internalID: 8698168981186428272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_65
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 874
+        width: 228
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89e2bc89e3d3c410800000000000000
+      internalID: 1496272501258512779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_66
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 931
+        width: 70
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd4d19c141f692290800000000000000
+      internalID: -7914672737957587749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_67
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 874
+        width: 102
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27a5f68b3861dfa0800000000000000
+      internalID: -5777722242063030482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_68
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 531
+        width: 248
+        height: 445
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8867e98f27c430b0800000000000000
+      internalID: -5749751817254246259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_69
+      rect:
+        serializedVersion: 2
+        x: 2007
+        y: 539
+        width: 238
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afe07c91ebdfc540800000000000000
+      internalID: 5030481070834904993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_70
+      rect:
+        serializedVersion: 2
+        x: 2516
+        y: 548
+        width: 224
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed432f0177ee313e0800000000000000
+      internalID: -2084060007389580066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_71
+      rect:
+        serializedVersion: 2
+        x: 3026
+        y: 556
+        width: 208
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e73861acfb13d60800000000000000
+      internalID: 7868280898674982499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_72
+      rect:
+        serializedVersion: 2
+        x: 3539
+        y: 567
+        width: 186
+        height: 370
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18117cc8ecd8b7fd0800000000000000
+      internalID: -2343123262851575423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_73
+      rect:
+        serializedVersion: 2
+        x: 3884
+        y: 880
+        width: 66
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd9925c13ecba080800000000000000
+      internalID: -9175013102680695370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_74
+      rect:
+        serializedVersion: 2
+        x: 3965
+        y: 856
+        width: 127
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1991a8af3088ae520800000000000000
+      internalID: 2732145674623261073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_75
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 464
+        width: 256
+        height: 453
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361717d3be2a19070800000000000000
+      internalID: 8111443535102832995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_76
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 619
+        width: 105
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a138976d7a2dd3cb0800000000000000
+      internalID: -4882514802700090598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_77
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 515
+        width: 359
+        height: 359
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 684c9388ec73b4f10800000000000000
+      internalID: 2254957398617343110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_78
+      rect:
+        serializedVersion: 2
+        x: 3884
+        y: 688
+        width: 109
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf8fafeb946041f0800000000000000
+      internalID: -1062738891155468340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_79
+      rect:
+        serializedVersion: 2
+        x: 3884
+        y: 503
+        width: 175
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a302a95303de05a0800000000000000
+      internalID: -6553068396435340381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_80
+      rect:
+        serializedVersion: 2
+        x: 3976
+        y: 695
+        width: 119
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1074de343077c7650800000000000000
+      internalID: 6231986840282154753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_81
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 445
+        width: 148
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56bb2c07a915c5f0800000000000000
+      internalID: -737154758750783909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_82
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 444
+        width: 91
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34014a6ee1bf55df0800000000000000
+      internalID: -191971298956275645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_83
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 9
+        width: 428
+        height: 506
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba45a0aa4c4673e00800000000000000
+      internalID: 1024398236079248555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_84
+      rect:
+        serializedVersion: 2
+        x: 4017
+        y: 498
+        width: 64
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86245f7192706b40800000000000000
+      internalID: 5431467119840863887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_85
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 859
+        height: 443
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5658c8c5cc4d40e0800000000000000
+      internalID: -2284085023646132646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_86
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 444
+        width: 61
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d03be1c51e126ff0800000000000000
+      internalID: -44439967523721006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_87
+      rect:
+        serializedVersion: 2
+        x: 1989
+        y: 9
+        width: 274
+        height: 449
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cefda124b5a8b6e0800000000000000
+      internalID: -1821523856193618239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_88
+      rect:
+        serializedVersion: 2
+        x: 2491
+        y: 9
+        width: 273
+        height: 455
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d099141adc02c180800000000000000
+      internalID: -9096694166555356976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_89
+      rect:
+        serializedVersion: 2
+        x: 2995
+        y: 11
+        width: 269
+        height: 465
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad189f9bfbd067200800000000000000
+      internalID: 177344352437764570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_90
+      rect:
+        serializedVersion: 2
+        x: 3500
+        y: 15
+        width: 263
+        height: 456
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd08849cca2e38b0800000000000000
+      internalID: -5170648264021111354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_91
+      rect:
+        serializedVersion: 2
+        x: 3893
+        y: 195
+        width: 137
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63b92785b8db6d10800000000000000
+      internalID: 2120026323776287599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_92
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 9
+        width: 275
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ddda26fb6f4ff600800000000000000
+      internalID: 504209008398884313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_93
+      rect:
+        serializedVersion: 2
+        x: 4036
+        y: 113
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea30cae7bf379bc0800000000000000
+      internalID: -3776479703376839956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_94
+      rect:
+        serializedVersion: 2
+        x: 4059
+        y: 127
+        width: 33
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8565695c7cab30ef0800000000000000
+      internalID: -143065395969501608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_95
+      rect:
+        serializedVersion: 2
+        x: 4063
+        y: 102
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23c2bc8aaadd3990800000000000000
+      internalID: -7404521786287406293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_96
+      rect:
+        serializedVersion: 2
+        x: 4036
+        y: 73
+        width: 33
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf2a1f1ee30a3510800000000000000
+      internalID: 1529539344704614345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_97
+      rect:
+        serializedVersion: 2
+        x: 4036
+        y: 1
+        width: 53
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3fc5e2260c2da30800000000000000
+      internalID: 4238661727226229736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mascot_98
+      rect:
+        serializedVersion: 2
+        x: 4070
+        y: 73
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33717a65bfc2b0b10800000000000000
+      internalID: 1948700721770075955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mascot_0: -3978659664173842694
+      mascot_1: -2316462028977299531
+      mascot_10: -6733575211530071347
+      mascot_11: -1876517557296040296
+      mascot_12: 8103454160611126427
+      mascot_13: -2966108499540608786
+      mascot_14: 4911722662679966353
+      mascot_15: -3001839120632119361
+      mascot_16: -950264045866372553
+      mascot_17: -6957572556531079688
+      mascot_18: 3073744279744521410
+      mascot_19: 6907021597406470789
+      mascot_2: 3792748746676035705
+      mascot_20: 2577050005528490787
+      mascot_21: -3397693492313686590
+      mascot_22: 3525798740157807738
+      mascot_23: 8321494452996677708
+      mascot_24: -5722755457582670522
+      mascot_25: 2382722586091100083
+      mascot_26: -4919054344785817669
+      mascot_27: -3244527365395927712
+      mascot_28: -4599765049900588017
+      mascot_29: 3790010273138875897
+      mascot_3: -6726116174668759687
+      mascot_30: 1696906074212042364
+      mascot_31: 8110714132065806701
+      mascot_32: 2958670018650050224
+      mascot_33: -5042273225778047308
+      mascot_34: 523064368105878272
+      mascot_35: -8721609061780018992
+      mascot_36: -4423316926676483462
+      mascot_37: 6009678338077771940
+      mascot_38: 3790019863083627720
+      mascot_39: 9004094957189553413
+      mascot_4: -7250637803364851156
+      mascot_40: 3800347506606044660
+      mascot_41: 5710802294332571640
+      mascot_42: 1906224028248454587
+      mascot_43: 2840726910969043499
+      mascot_44: 2171178058680056910
+      mascot_45: 5411547663773396984
+      mascot_46: -5558957130011879781
+      mascot_47: -8556464344457072079
+      mascot_48: -7454602332363159749
+      mascot_49: 3291311938570926809
+      mascot_5: -5601415268255914446
+      mascot_50: -1146692653998071010
+      mascot_51: 7491910024147114478
+      mascot_52: 3097935445115487683
+      mascot_53: 7918747796492893579
+      mascot_54: 8915451568677732458
+      mascot_55: -7311798779237210807
+      mascot_56: -1823089632150979800
+      mascot_57: 1116626835334859546
+      mascot_58: -6064495107320368918
+      mascot_59: 142232585373318748
+      mascot_6: -833341923843482394
+      mascot_60: 3063914457515658938
+      mascot_61: 8880928447751763593
+      mascot_62: 8794837136742342692
+      mascot_63: -4135255593261841141
+      mascot_64: 8698168981186428272
+      mascot_65: 1496272501258512779
+      mascot_66: -7914672737957587749
+      mascot_67: -5777722242063030482
+      mascot_68: -5749751817254246259
+      mascot_69: 5030481070834904993
+      mascot_7: -1382754867987488505
+      mascot_70: -2084060007389580066
+      mascot_71: 7868280898674982499
+      mascot_72: -2343123262851575423
+      mascot_73: -9175013102680695370
+      mascot_74: 2732145674623261073
+      mascot_75: 8111443535102832995
+      mascot_76: -4882514802700090598
+      mascot_77: 2254957398617343110
+      mascot_78: -1062738891155468340
+      mascot_79: -6553068396435340381
+      mascot_8: -7826389553127436172
+      mascot_80: 6231986840282154753
+      mascot_81: -737154758750783909
+      mascot_82: -191971298956275645
+      mascot_83: 1024398236079248555
+      mascot_84: 5431467119840863887
+      mascot_85: -2284085023646132646
+      mascot_86: -44439967523721006
+      mascot_87: -1821523856193618239
+      mascot_88: -9096694166555356976
+      mascot_89: 177344352437764570
+      mascot_9: 1708491380564062268
+      mascot_90: -5170648264021111354
+      mascot_91: 2120026323776287599
+      mascot_92: 504209008398884313
+      mascot_93: -3776479703376839956
+      mascot_94: -143065395969501608
+      mascot_95: -7404521786287406293
+      mascot_96: 1529539344704614345
+      mascot_97: 4238661727226229736
+      mascot_98: 1948700721770075955
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

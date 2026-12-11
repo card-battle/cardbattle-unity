@@ -1,0 +1,135 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: LoginScene_Strings_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 92c612c8f114c43a79f2b26c07bc11cf, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 14387858366464
+    m_Localized: Connecting...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14387858366469
+    m_Localized: Connecting to {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14387837394944
+    m_Localized: Connect wallet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14387858366468
+    m_Localized: Log In
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14387858366466
+    m_Localized: Sign Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14387858366474
+    m_Localized: Switch Wallet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14387858366472
+    m_Localized: Switch wallet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14387858366465
+    m_Localized: Waiting to connect...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14387858366467
+    m_Localized: Waiting to sign...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14387858366470
+    m_Localized: 'Wallet: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23327857958912
+    m_Localized: Wallet connected successfully.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23327870541824
+    m_Localized: Wallet disconnected. Please select another wallet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23327870541825
+    m_Localized: Approved.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244000
+    m_Localized: Welcome back!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244001
+    m_Localized: Welcome back! Sign in to continue.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244002
+    m_Localized: Connecting wallet...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244003
+    m_Localized: Wallet connected. Sign the message to continue...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244004
+    m_Localized: Waiting for signature...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244005
+    m_Localized: Signed in.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244006
+    m_Localized: Connecting to server...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244007
+    m_Localized: Connected and authenticated. Fetching profile...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244008
+    m_Localized: Reconnecting wallet...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244009
+    m_Localized: Connected and authenticated. Fetching config...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244010
+    m_Localized: Connected and authenticated. Fetching your cards...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244011
+    m_Localized: Fetching cards for {0}...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244012
+    m_Localized: Connected and authenticated. Opening HomeScene...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6804411232804864
+    m_Localized: Select wallet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6807226613227520
+    m_Localized: Installed
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: LoginScene_Strings Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: LoginScene_Strings
+  m_TableCollectionNameGuidString: 92c612c8f114c43a79f2b26c07bc11cf
+  m_Entries:
+  - m_Id: 14387858366464
+    m_Key: CONNECTING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14387858366469
+    m_Key: CONNECTING_TO_WALLET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14387837394944
+    m_Key: CONNECT_WALLET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14387858366468
+    m_Key: LOG_IN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14387858366466
+    m_Key: SIGN_MESSAGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14387858366474
+    m_Key: SWITCH_WALLET_BUTTON
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14387858366472
+    m_Key: SWITCH_WALLET_CONFIRM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14387858366465
+    m_Key: WAITING_TO_CONNECT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14387858366467
+    m_Key: WAITING_TO_SIGN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14387858366470
+    m_Key: WALLET_ADDRESS_LABEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23327857958912
+    m_Key: WALLET_CONNECTED_SUCCESS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23327870541824
+    m_Key: WALLET_DISCONNECTED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23327870541825
+    m_Key: APPROVED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244000
+    m_Key: WELCOME_BACK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244001
+    m_Key: WELCOME_BACK_SIGN_IN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244002
+    m_Key: CONNECTING_WALLET_STATUS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244003
+    m_Key: WALLET_CONNECTED_SIGN_PROMPT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244004
+    m_Key: WAITING_FOR_SIGNATURE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244005
+    m_Key: SIGNED_IN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244006
+    m_Key: CONNECTING_TO_SERVER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244007
+    m_Key: FETCHING_PROFILE_STATUS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244008
+    m_Key: RECONNECTING_WALLET_STATUS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244009
+    m_Key: FETCHING_CONFIG_STATUS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244010
+    m_Key: FETCHING_CARDS_STATUS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244011
+    m_Key: FETCHING_CARDS_FOR_WALLET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787910862244012
+    m_Key: OPENING_HOME_STATUS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6804411232804864
+    m_Key: SELECT_WALLET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6807226613227520
+    m_Key: INSTALLED
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1404809237475623200
+  references:
+    version: 2
+    RefIds:
+    - rid: 1404809237475623200
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1787820045465

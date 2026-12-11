@@ -1,0 +1,23 @@
+icon-my bag.png
+size:416,416
+filter:Linear,Linear
+scale:0.5
+card 1
+bounds:378,364,34,48
+card 2
+bounds:342,364,34,48
+card 3
+bounds:306,363,34,49
+light up
+bounds:2,304,82,108
+mybag_back
+bounds:212,355,57,43
+rotate:90
+mybag_body
+bounds:150,328,84,60
+rotate:90
+mybag_up
+bounds:257,341,71,47
+rotate:90
+star glow
+bounds:84,348,64,64
